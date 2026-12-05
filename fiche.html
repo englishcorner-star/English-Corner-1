@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche — Language Toolbox</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<main id="fiche">
+<style>
+.fhead{background:var(--toolbox);color:var(--toolbox-ink)}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}
+.crumb a{color:inherit}
+.fhead .goal{font-size:20px;max-width:58ch;margin:.5em 0 0}
+.fhead .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.fhead .chip{background:color-mix(in srgb,var(--paper) 65%,transparent);color:inherit}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:10px}
+.toc a{flex:none;font-size:15px;font-weight:700;text-decoration:none;color:var(--ink);padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+@media(min-width:900px){.toc{position:sticky;top:68px;z-index:5;background:var(--bg)}}
+.sec{padding-block:34px;border-bottom:1px solid var(--line);max-width:900px}
+.sec:last-child{border-bottom:0}
+.sec h2{display:flex;align-items:center;gap:12px}
+.num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--toolbox);color:var(--toolbox-ink);font-size:18px;font-family:"Nunito Sans",sans-serif;font-weight:800;flex:none}
+.learn{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.learn li{display:flex;gap:10px;align-items:flex-start}
+.learn .icon{color:var(--ok);width:22px;height:22px;margin-top:3px}
+.letter{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px 26px;box-shadow:var(--shadow);font-size:18px}
+.letter p{margin:0 0 .5em}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{background:var(--toolbox);color:var(--toolbox-ink);font-size:15px}
+.tbl td[lang=en]{font-style:italic}
+.rule{font-family:Fraunces,serif;font-size:22px;background:var(--paper);border-radius:18px;padding:16px 22px;border:2px solid var(--toolbox)}
+.notes{padding-left:1.2em}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.duo .card{padding:20px}
+.duo .card h3{margin-bottom:.2em}
+.markers{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.markers .chip{background:var(--bg)}
+.callout{display:flex;gap:12px;align-items:flex-start;border-radius:18px;padding:16px 20px;margin-top:16px}
+.callout.trap{background:var(--ko-bg)}
+.callout.var{background:var(--sound)}
+.callout .icon{flex:none;margin-top:2px}
+.mist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mist .card{padding:18px 20px}
+.mist .w{color:var(--ko);text-decoration:line-through;text-decoration-thickness:2px}
+.mist .r{color:var(--ok);font-weight:700}
+@media(max-width:700px){.duo,.mist{grid-template-columns:minmax(0,1fr)}}
+.review{margin-top:0}
+</style>
+<section class="band fhead" id="fhead"><div class="wrap" id="headwrap"><p>Chargement de la fiche…</p></div></section>
+<div class="wrap"><nav class="toc" id="toc" aria-label="Sommaire de la fiche"></nav><div id="body"></div></div>
+
+<style>
+.ex{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:22px clamp(16px,3vw,28px);margin-bottom:22px;box-shadow:var(--shadow)}
+.ex-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.step{font-size:13px;font-weight:800;padding:3px 12px;border-radius:999px;background:var(--practice);color:var(--practice-ink)}
+.ex h3{margin:0}
+.items{list-style:none;counter-reset:it;padding:0;margin:10px 0 0;display:grid;gap:14px}
+.item{counter-increment:it;position:relative;padding:14px 0 14px 40px;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}
+.item::before{content:counter(it);position:absolute;left:0;top:14px;width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:14px;font-weight:800}
+.ex-write .item{padding-left:0}.ex-write .item::before{display:none}
+.q{font-size:19px;margin:0 0 10px}
+.opts{display:flex;gap:10px;flex-wrap:wrap}
+.opt{border-color:var(--line)}
+.opt.good,.tok.bad.fixed{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.opt.bad{background:var(--ko-bg);border-color:var(--ko);color:var(--ko)}
+.gapline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:19px}
+.gapline input{width:min(230px,100%)}
+.gapline input.good{border-color:var(--ok);background:var(--ok-bg)}
+.gapline input.shown{border-color:var(--ko);background:var(--ko-bg)}
+.tokens{display:flex;flex-wrap:wrap;gap:8px;font-size:19px;margin:0 0 6px}
+.tok{border:1.5px dashed var(--line);font-weight:600;border-radius:12px;padding:6px 12px}
+.tok.clean{opacity:.5;border-style:solid}
+.tok.bad{background:var(--ko-bg);border:1.5px solid var(--ko);color:var(--ko)}
+.fb{margin-top:10px;padding:12px 16px;border-radius:14px;font-size:16px}
+.fb.ok{background:var(--ok-bg)}
+.fb.ko{background:var(--ko-bg)}
+.help{margin-top:10px}
+.hint{background:var(--hint-bg);border-radius:12px;padding:8px 14px;margin:0 0 8px;font-size:16px}
+.hintbtn{border:0;background:none;padding:6px 0;color:var(--accent);min-height:36px}
+.score{margin:14px 0 0;font-weight:700;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.again{min-height:38px;padding:6px 14px;font-size:15px}
+textarea{width:100%;resize:vertical;margin-top:8px}
+.good-count .wc{color:var(--ok);font-weight:800}
+.crit{list-style:none;padding:0;display:grid;gap:6px}
+.crit label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.crit input,.checks input{width:20px;height:20px;min-height:0;margin-top:3px;accent-color:var(--accent);flex:none}
+.model{margin-top:12px;background:var(--bg);border-radius:16px;padding:14px 18px}
+.model [lang=en]{font-size:18px;font-style:italic;margin:0}
+h4{font-size:17px;margin:16px 0 8px}
+.checks{list-style:none;padding:0;display:grid;gap:8px}
+.checks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.related{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+</main>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/exercises.js"></script>
+<script>
+{
+  const {esc, icon, frame, data, store, deco} = EC;
+  frame('toolbox.html');
+  deco(document.getElementById('fhead'), ['toolbox', 'bulb', 'pen', 'check', 'clock', 'strat']);
+  const id = (location.hash.slice(1) || 'present-perfect').replace(/[^a-z0-9-]/g, '');
+
+  data(`data/fiches/${id}.json`).then(f => {
+    document.title = f.title + ' — The English Corner';
+    document.getElementById('headwrap').innerHTML = `
+      <p class="crumb"><a href="toolbox.html">Language Toolbox</a> · ${esc(f.group)}</p>
+      <h1>${esc(f.title)}</h1>
+      <p class="goal">${esc(f.goal)}</p>
+      <div class="chips"><span class="chip">Niveau ${esc(f.level)}</span><span class="chip">Explications en français</span><span class="chip">Exercices corrigés et expliqués</span></div>`;
+
+    const S = [];
+    const sec = (id, title, html) => S.push({id, title, html});
+    sec('objectifs', 'Ce que tu vas apprendre', `<ul class="learn">${f.learn.map(l => `<li>${icon('check')}<span>${esc(l)}</span></li>`).join('')}</ul>`);
+    sec('observe', 'Observe', `<p>${esc(f.observe.intro)}</p>
+      <div class="letter" lang="en">${f.observe.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
+      <p style="margin-top:16px"><b>${esc(f.observe.question)}</b></p>
+      <details class="callout var"><summary style="cursor:pointer;font-weight:700">Vérifier mes hypothèses</summary><p style="margin:.6em 0 0">${esc(f.observe.answer)}</p></details>`);
+    sec('quand', 'Quand utiliser le present perfect ?', `<p>${esc(f.when.intro)}</p>
+      <table class="tbl stack"><thead><tr><th>Situation</th><th>Exemple</th><th>Pourquoi ?</th></tr></thead><tbody>
+      ${f.when.rows.map(r => `<tr><td>${esc(r.situation)}</td><td lang="en">${esc(r.example)}</td><td>${esc(r.why)}</td></tr>`).join('')}</tbody></table>`);
+    sec('construction', 'Comment le construire ?', `<p class="rule">${esc(f.build.rule)}</p>
+      <table class="tbl stack" style="margin-top:16px"><thead><tr><th>Forme</th><th>Construction</th><th>Exemple</th></tr></thead><tbody>
+      ${f.build.rows.map(r => `<tr><td><b>${esc(r.form)}</b></td><td>${esc(r.pattern)}</td><td lang="en">${esc(r.example)}</td></tr>`).join('')}</tbody></table>
+      <ul class="notes">${f.build.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>`);
+    const col = c => `<div class="card"><h3>${esc(c.label)}</h3><p class="muted" style="margin:0">${esc(c.idea)}</p><div class="markers">${c.markers.map(m => `<span class="chip" lang="en">${esc(m)}</span>`).join('')}</div></div>`;
+    sec('comparer', 'Present perfect ou prétérit ?', `<p>${esc(f.compare.intro)}</p><div class="duo">${col(f.compare.pp)}${col(f.compare.pret)}</div>
+      <div class="callout trap">${icon('bulb')}<p style="margin:0"><b>Piège.</b> ${esc(f.compare.trap)}</p></div>
+      <div class="callout var">${icon('sound')}<p style="margin:0"><b>Variantes de l'anglais.</b> ${esc(f.compare.variant)}</p></div>`);
+    sec('erreurs', 'Erreurs fréquentes', `<div class="mist">${f.mistakes.map(m => `<div class="card"><p lang="en" class="w" style="margin:0">${esc(m.wrong)}</p><p lang="en" class="r" style="margin:.2em 0 .5em">${esc(m.right)}</p><p class="small" style="margin:0">${esc(m.rule)}</p></div>`).join('')}</div>`);
+    sec('exercices', 'Entraîne-toi', `<p class="muted">Les exercices vont du plus simple au plus complexe. Si tu bloques, demande un indice : la correction n'arrive qu'à la fin.</p><div id="exs"></div>`);
+    sec('bilan', 'Fais le point', `<ul class="checks" id="checks">${f.checklist.map((c, k) => `<li><label><input type="checkbox" data-k="${k}"> ${esc(c)}</label></li>`).join('')}</ul>
+      <h4>Pour aller plus loin</h4><div class="related">${f.related.map(r => `<span class="chip">${esc(r.title)} · bientôt</span>`).join('')}</div>`);
+
+    document.getElementById('toc').innerHTML = S.map((s, i) => `<a href="#${s.id}">${i + 1}. ${esc(s.title)}</a>`).join('');
+    document.getElementById('body').innerHTML = (f.status === 'a_valider' ? `<div class="review" style="margin-top:20px">${icon('pen')}<span><b>Version de travail.</b> Cette fiche est en attente de validation par l'enseignante.</span></div>` : '') +
+      S.map((s, i) => `<section class="sec" id="${s.id}"><h2><span class="num">${i + 1}</span>${esc(s.title)}</h2>${s.html}</section>`).join('');
+
+    // Les liens du sommaire défilent sans changer l'adresse (l'ancre sert à choisir la fiche)
+    document.getElementById('toc').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); document.getElementById(a.getAttribute('href').slice(1)).scrollIntoView({behavior: 'smooth'}); });
+
+    const exs = document.getElementById('exs');
+    f.exercises.forEach((ex, n) => {
+      const box = document.createElement('div');
+      box.className = 'ex ex-' + ex.type;
+      box.innerHTML = `<div class="ex-head"><span class="step">${esc(ex.step)}</span><h3>${esc(ex.title)}</h3></div>${ex.intro ? `<p class="muted" style="margin:0">${esc(ex.intro)}</p>` : ''}`;
+      exs.append(box);
+      Exercises.render(ex, box, f.id + ':' + n);
+    });
+
+    const ck = 'check:' + f.id, saved = store.get(ck, []);
+    const checks = document.getElementById('checks');
+    checks.querySelectorAll('input').forEach(c => c.checked = saved.includes(+c.dataset.k));
+    checks.addEventListener('change', () => store.set(ck, [...checks.querySelectorAll('input:checked')].map(c => +c.dataset.k)));
+  }).catch(() => {
+    document.getElementById('headwrap').innerHTML = '<h1>Fiche introuvable</h1><p>Cette fiche n\'existe pas encore. <a href="toolbox.html">Retour à la Language Toolbox</a></p>';
+  });
+  window.addEventListener('hashchange', () => location.reload());
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

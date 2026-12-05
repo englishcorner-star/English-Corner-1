@@ -1,0 +1,14 @@
+{
+  "fiches": [
+    {"id":"present-simple-be-ing","title":"Present simple ou BE + ING ?","group":"Temps et aspects","level":"A1–A2","ready":false,"keywords":["présent","present continuous","habitudes","action en cours"]},
+    {"id":"preterit","title":"Le prétérit : raconter au passé","group":"Temps et aspects","level":"A2","ready":false,"keywords":["past simple","passé","verbes irréguliers","-ed"]},
+    {"id":"present-perfect","title":"Present perfect ou prétérit ?","group":"Temps et aspects","level":"A2–B1","ready":true,"status":"a_valider","keywords":["present perfect","prétérit","past simple","since","for","ever","never","already","yet","passé composé"]},
+    {"id":"voix-passive","title":"La voix passive","group":"Structures","level":"B1","ready":false,"keywords":["passive","be + participe passé","by"]},
+    {"id":"comparatifs","title":"Comparer : comparatifs et superlatifs","group":"Structures","level":"A2","ready":false,"keywords":["comparatif","superlatif","than","the most","as as"]},
+    {"id":"modaux","title":"Les modaux : capacité, obligation, conseil, probabilité","group":"Structures","level":"A2–B1","ready":false,"keywords":["can","must","should","may","might","have to"]},
+    {"id":"questions","title":"Poser une question et faire une négation","group":"Syntaxe","level":"A1–A2","ready":false,"keywords":["question","négation","auxiliaire","do","does","did"]},
+    {"id":"opposition-concession","title":"Nuancer : however, whereas, although, despite","group":"Connecteurs","level":"B1–B2","ready":false,"keywords":["connecteurs","opposition","concession","nuancer"]},
+    {"id":"opinion","title":"Donner et justifier son opinion","group":"Fonctions langagières","level":"A2–B1","ready":false,"keywords":["opinion","agree","disagree","I think","in my opinion"]},
+    {"id":"quantifieurs","title":"Some, any, much, many : les quantifieurs","group":"Syntaxe","level":"A2","ready":false,"keywords":["some","any","much","many","a lot of","few","little"]}
+  ]
+}

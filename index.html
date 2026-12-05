@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The English Corner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<main>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:.25em}
+.hero .lead{font-size:20px;color:var(--muted);max-width:30ch}
+.ask{margin-top:28px}
+.ask label{display:block;font-family:Fraunces,serif;font-size:22px;font-weight:600;margin-bottom:10px}
+.searchbox{display:flex;align-items:center;gap:10px;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:4px 6px 4px 16px;box-shadow:var(--shadow)}
+.searchbox input{border:0;flex:1;background:none;padding-left:0}
+.searchbox input:focus-visible{outline:none}
+.searchbox:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.results{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
+.results a{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:14px;background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600}
+.results .soon{opacity:.65}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="hero"><div class="wrap hero">
+  <div>
+    <h1>Small steps, big&nbsp;progress.</h1>
+    <p class="lead">Learn English. Build your confidence. Find your voice.</p>
+    <form class="ask" role="search" id="ask">
+      <label for="q">Que souhaites-tu travailler aujourd'hui&nbsp;?</label>
+      <div class="searchbox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
+        <input id="q" type="search" placeholder="present perfect, vocabulaire, prononciation…" autocomplete="off">
+        <button class="primary" type="submit">Chercher</button></div>
+      <ul class="results" id="results" aria-live="polite"></ul>
+    </form>
+  </div>
+
+<style>
+.wotd{background:var(--paper);border-radius:32px;box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden}
+.wotd-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 26px;background:var(--toolbox);color:var(--toolbox-ink);font-weight:800;font-size:15px;flex-wrap:wrap}
+.wotd-body{padding:22px 26px 26px}
+.wotd-word{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.wotd-word h2{font-size:clamp(42px,6vw,60px);margin:0;letter-spacing:-.01em}
+.ipa{color:var(--muted);font-size:18px}
+.listen{border-color:var(--line);min-height:40px;padding:6px 14px;font-size:15px}
+.wotd .fr{font-family:Fraunces,serif;font-size:24px;font-weight:600;margin:.4em 0 .2em}
+.wotd .ex{border-left:4px solid var(--toolbox);padding:8px 0 8px 16px;margin:16px 0;font-size:19px;font-style:italic}
+.wotd .ex-fr{font-style:normal;font-size:16px;color:var(--muted);margin-top:4px}
+.extra{display:inline-flex;gap:8px;flex-wrap:wrap;background:var(--bg);border-radius:14px;padding:8px 14px;font-size:15px}
+.reveal{border:0;background:none;padding:0;min-height:0;color:var(--accent);font-size:15px;text-decoration:underline;font-weight:700}
+</style>
+  <article class="wotd" id="wotd" aria-label="Word of the Day">
+    <div class="wotd-head"><span>Word of the Day</span><span id="wotd-date"></span></div>
+    <div class="wotd-body"><p class="muted">Chargement du mot du jour…</p></div>
+  </article>
+</div></section>
+
+<style>
+.grid8{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.rub{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:var(--radius);text-decoration:none;color:var(--ink);min-height:190px;position:relative;transition:transform .2s}
+a.rub:hover{transform:translateY(-3px)}
+.rub .icon{width:34px;height:34px;margin-bottom:8px}
+.rub h3{margin:0;font-size:21px}
+.rub .fr{font-weight:700;font-size:15px}
+.rub .tag{font-size:15px;opacity:.85;margin-top:auto}
+.rub .state{position:absolute;top:18px;right:18px;font-size:13px;font-weight:800;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--paper) 70%,transparent)}
+@media(max-width:980px){.grid8{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid8{grid-template-columns:minmax(0,1fr)}.rub{min-height:0}}
+</style>
+<section class="band" id="rubriques" style="padding-top:0"><div class="wrap">
+  <h2>Explore your learning space</h2>
+  <p class="muted">Huit espaces pour comprendre, apprendre, t'entraîner et progresser — à ton rythme, quel que soit ton niveau.</p>
+  <div class="grid8" id="grid8"></div>
+</div></section>
+
+<style>
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.trio .card{padding:24px;display:flex;flex-direction:column;gap:6px}
+.trio .icon{width:32px;height:32px;color:var(--accent)}
+.routine{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.routine label{display:flex;gap:10px;align-items:center;padding:8px 12px;border-radius:12px;background:var(--bg);cursor:pointer}
+.routine input{width:20px;height:20px;min-height:0;accent-color:var(--accent)}
+.routine .t{margin-left:auto;font-size:13px;color:var(--muted);white-space:nowrap}
+@media(max-width:900px){.trio{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--strat);color:var(--ink)"><div class="wrap">
+  <div class="trio">
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M6.5 6.5l3 3M17.5 6.5l-3 3M6.5 17.5l3-3M17.5 17.5l-3-3"/></svg>
+      <h3>English Rescue Kit</h3>
+      <p>Reprendre les bases, quel que soit ton niveau : construire une phrase, BE, HAVE, DO, poser une question.</p>
+      <span class="chip" style="margin-top:auto;align-self:flex-start">En préparation</span>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M15 9l-2 4-4 2 2-4z"/></svg>
+      <h3>Find your level</h3>
+      <p>Identifie tes acquis et les compétences à travailler, puis retrouve les ressources faites pour toi.</p>
+      <span class="chip" style="margin-top:auto;align-self:flex-start">En préparation</span>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+      <h3>English in 5 minutes</h3>
+      <p class="small muted">A little English every day makes a big difference.</p>
+      <ul class="routine" id="routine"></ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.arch{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;list-style:none;padding:0;margin:0}
+.arch button{width:100%;text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:1px solid var(--line);border-radius:18px;padding:14px 16px;background:var(--paper);font-weight:400;min-height:0}
+.arch b{font-family:Fraunces,serif;font-size:20px;font-weight:600}
+.arch .d{font-size:13px;color:var(--muted)}
+.arch .f{font-size:15px}
+</style>
+<section class="band" id="archive"><div class="wrap">
+  <h2>Word of the Day — Archive</h2>
+  <p class="muted">Tu as manqué un mot ? Retrouve ceux des jours précédents. Clique sur un mot pour l'afficher en grand.</p>
+  <ul class="arch" id="arch"></ul>
+</div></section>
+</main>
+
+<script src="assets/js/site.js"></script>
+<script>
+{
+  const {esc, icon, RUBRICS, frame, data, store, today, dayIndex, fmtDate, speak, deco} = EC;
+  frame('index.html');
+  deco(document.getElementById('hero'));
+
+  // Rubriques
+  document.getElementById('grid8').innerHTML = RUBRICS.map(r => {
+    const inner = `${icon(r.id)}<h3>${esc(r.name)}</h3><span class="fr">${esc(r.fr)}</span><span class="tag">${esc(r.tag)}</span>${r.href ? '' : '<span class="state">Bientôt</span>'}`;
+    const style = `background:var(--${r.id});color:var(--${r.id}-ink)`;
+    return r.href ? `<a class="rub" href="${r.href}" style="${style}">${inner}</a>` : `<div class="rub" style="${style}" aria-disabled="true">${inner}</div>`;
+  }).join('');
+
+  // Routine du jour (cochée par l'élève, mémorisée pour la journée)
+  const steps = [['Learn','Découvrir le mot du jour','1 min'],['Review','Réviser quelques mots','1 min'],['Practise','Réaliser un exercice rapide','2 min'],['Speak','Prononcer une phrase à voix haute','1 min']];
+  const key = 'routine:' + dayIndex(today());
+  const done = store.get(key, []);
+  const ul = document.getElementById('routine');
+  ul.innerHTML = steps.map(([en, fr, t], i) => `<li><label><input type="checkbox" data-i="${i}"${done.includes(i) ? ' checked' : ''}><span><b>${en}</b> · ${fr}</span><span class="t">${t}</span></label></li>`).join('');
+  ul.addEventListener('change', e => {
+    const i = +e.target.dataset.i, s = new Set(store.get(key, []));
+    e.target.checked ? s.add(i) : s.delete(i);
+    store.set(key, [...s]);
+  });
+
+  // Word of the Day
+  const card = document.getElementById('wotd');
+  const POS = {noun:'nom', verb:'verbe', adjective:'adjectif', adverb:'adverbe', conjunction:'conjonction'};
+  function show(w, date) {
+    document.getElementById('wotd-date').textContent = date;
+    card.querySelector('.wotd-body').innerHTML = `
+      <div class="wotd-word"><h2 lang="en">${esc(w.word)}</h2><span class="chip">${esc(w.level)}</span></div>
+      <p style="margin:.3em 0 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="ipa">${esc(w.ipa)} · ${esc(POS[w.pos] || w.pos)}</span>
+        <button class="listen" type="button" id="say">${icon('speaker')} Écouter</button></p>
+      <p class="fr">${esc(w.fr)}</p>
+      <p>${esc(w.def)}</p>
+      <div class="ex" lang="en">${esc(w.ex)}<div class="ex-fr" id="exfr" hidden>${esc(w.exFr)}</div></div>
+      <p style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin:0">
+        ${w.extra ? `<span class="extra"><b>${esc(w.extra.type)}</b> <span>${esc(w.extra.value)}</span></span>` : ''}
+        <button class="reveal" type="button" id="tr">Voir la traduction de l'exemple</button></p>`;
+    card.querySelector('#say').onclick = () => speak(w.word + '. ' + w.ex);
+    card.querySelector('#tr').onclick = e => { const f = card.querySelector('#exfr'); f.hidden = !f.hidden; e.target.textContent = f.hidden ? "Voir la traduction de l'exemple" : 'Masquer la traduction'; };
+  }
+
+  data('data/words.json').then(({words}) => {
+    const t = today(), n = words.length;
+    const pick = d => words[((dayIndex(d) % n) + n) % n];
+    show(pick(t), fmtDate(t));
+    const past = Array.from({length: 14}, (_, i) => { const d = new Date(t); d.setDate(t.getDate() - i - 1); return d; });
+    const arch = document.getElementById('arch');
+    arch.innerHTML = past.map((d, i) => { const w = pick(d); return `<li><button type="button" data-i="${i}"><span class="d">${esc(fmtDate(d))}</span><b lang="en">${esc(w.word)}</b><span class="f">${esc(w.fr)} · ${esc(w.level)}</span></button></li>`; }).join('');
+    arch.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = past[+b.dataset.i]; show(pick(d), fmtDate(d)); card.scrollIntoView({behavior:'smooth', block:'center'}); });
+  }).catch(() => { card.querySelector('.wotd-body').innerHTML = '<p>Le mot du jour n\'a pas pu être chargé.</p>'; });
+
+  // Recherche globale (rubriques + fiches)
+  let index = RUBRICS.map(r => ({t: r.name + ' — ' + r.fr, k: (r.name + ' ' + r.fr + ' ' + r.tag).toLowerCase(), href: r.href, ic: r.id}));
+  data('data/fiches/index.json').then(({fiches}) => {
+    index = index.concat(fiches.map(f => ({t: f.title + (f.ready ? '' : ' (en préparation)'), k: (f.title + ' ' + (f.keywords || []).join(' ') + ' ' + f.level).toLowerCase(), href: f.ready ? 'fiche.html#' + f.id : null, ic: 'toolbox'})));
+  }).catch(() => {});
+  const q = document.getElementById('q'), res = document.getElementById('results');
+  const run = () => {
+    const v = q.value.trim().toLowerCase();
+    if (v.length < 2) { res.innerHTML = ''; return; }
+    const hits = index.filter(x => v.split(/\s+/).every(w => x.k.includes(w))).slice(0, 6);
+    res.innerHTML = hits.length ? hits.map(h => h.href ? `<li><a href="${h.href}">${icon(h.ic)}${esc(h.t)}</a></li>` : `<li><a class="soon" aria-disabled="true">${icon(h.ic)}${esc(h.t)}</a></li>`).join('') : '<li class="muted small">Aucun résultat pour l\'instant — le site s\'enrichit chaque semaine.</li>';
+  };
+  q.addEventListener('input', run);
+  document.getElementById('ask').addEventListener('submit', e => { e.preventDefault(); run(); const a = res.querySelector('a[href]'); if (a) location.href = a.getAttribute('href'); });
+}
+</script>
+</body>
+</html>
