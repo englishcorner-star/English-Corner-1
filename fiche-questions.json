@@ -1,0 +1,124 @@
+{
+  "id": "questions",
+  "title": "Poser une question et faire une négation",
+  "rubric": "toolbox",
+  "group": "Syntaxe",
+  "level": "A1–A2",
+  "status": "a_valider",
+  "goal": "Poser des questions pour obtenir une information, interviewer quelqu'un ou préparer un quiz — et dire ce qui n'est pas vrai.",
+  "learn": [
+    "Construire une question fermée (yes / no) et une question ouverte (wh-).",
+    "Choisir le bon auxiliaire : be, do, have ou un modal.",
+    "Construire une phrase négative.",
+    "Repérer le cas particulier des questions sur le sujet (Who lives here?)."
+  ],
+  "observe": {
+    "intro": "Pour préparer un quiz sur le monde anglophone, une équipe a écrit ces questions :",
+    "text": [
+      "Is English the only official language in Canada?",
+      "Where do Australians celebrate Christmas: on the beach or in the snow?",
+      "When did Ireland join the European Union?",
+      "Who wrote the first Harry Potter book?"
+    ],
+    "question": "Quel petit mot se place avant le sujet dans les trois premières questions ? Et pourquoi la dernière question n'en a-t-elle pas ?",
+    "answer": "Un auxiliaire se place avant le sujet : Is (BE), do (présent), did (prétérit). Dans la dernière, Who est lui-même le sujet (quelqu'un a écrit le livre) : pas besoin d'auxiliaire, le verbe garde sa forme (wrote). Au passage : non, le Canada a deux langues officielles ; l'Irlande a rejoint l'UE (alors CEE) en 1973 ; et c'est J. K. Rowling."
+  },
+  "when": {
+    "title": "Quel type de question ?",
+    "intro": "En anglais, presque toutes les questions suivent le même ordre : (mot interrogatif) + auxiliaire + sujet + verbe.",
+    "rows": [
+      {"situation": "Question fermée avec BE", "example": "Are you tired?", "why": "BE se suffit à lui-même : on l'inverse avec le sujet."},
+      {"situation": "Question fermée avec un autre verbe", "example": "Do you like spicy food?", "why": "On ajoute do / does / did devant le sujet."},
+      {"situation": "Question ouverte (wh-)", "example": "Why does she want to leave?", "why": "Mot interrogatif + auxiliaire + sujet + verbe."},
+      {"situation": "Question sur le sujet", "example": "Who called you?", "why": "Who / What est le sujet : pas d'auxiliaire, ordre affirmatif."}
+    ]
+  },
+  "build": {
+    "title": "L'ordre des mots",
+    "rule": "(Wh-) + AUXILIAIRE + SUJET + VERBE + (complément) ? — Négation : SUJET + AUXILIAIRE + NOT + VERBE.",
+    "rows": [
+      {"form": "Présent", "pattern": "Do / Does + sujet + base verbale ? / don't, doesn't", "example": "Does he play rugby? / He doesn't play rugby."},
+      {"form": "Prétérit", "pattern": "Did + sujet + base verbale ? / didn't", "example": "Did they win? / They didn't win."},
+      {"form": "BE", "pattern": "Am / Is / Are / Was / Were + sujet ? / isn't, wasn't…", "example": "Was it expensive? / It wasn't expensive."},
+      {"form": "Present perfect", "pattern": "Have / Has + sujet + participe passé ?", "example": "Have you finished? / I haven't finished."},
+      {"form": "Modal", "pattern": "Modal + sujet + base verbale ?", "example": "Can you swim? / I can't swim."}
+    ],
+    "notes": [
+      "Mots interrogatifs : what (quoi), where (où), when (quand), why (pourquoi), who (qui), how (comment), which (lequel), whose (à qui).",
+      "Avec how : how old (âge), how long (durée), how often (fréquence), how much (quantité, prix), how many (nombre).",
+      "La préposition va souvent à la fin : Where are you from? What are you talking about?"
+    ]
+  },
+  "compare": {
+    "title": "Question sur le sujet ou sur le complément ?",
+    "intro": "C'est le piège le plus fréquent : tout dépend de ce que remplace le mot interrogatif.",
+    "cols": [
+      {"label": "Who / What = complément", "idea": "Avec auxiliaire", "markers": ["Who did you see? (tu as vu quelqu'un)", "What does she want?"]},
+      {"label": "Who / What = sujet", "idea": "Sans auxiliaire", "markers": ["Who saw you? (quelqu'un t'a vu)", "What happened?"]}
+    ],
+    "trap": "Le français permet de poser une question avec la seule intonation (« Tu viens ? »). En anglais écrit, il faut l'auxiliaire : You come? ✗ → Are you coming? / Do you come?",
+    "variant": "À l'oral familier, on entend parfois des questions sans auxiliaire (You OK? Coming tonight?), mais à l'écrit et à l'examen, la forme complète est attendue."
+  },
+  "mistakes": [
+    {"wrong": "Where you live?", "right": "Where do you live?", "rule": "Il faut l'auxiliaire do entre le mot interrogatif et le sujet."},
+    {"wrong": "Does she likes music?", "right": "Does she like music?", "rule": "Le -s est déjà porté par does : base verbale ensuite."},
+    {"wrong": "Who did write this song?", "right": "Who wrote this song?", "rule": "Who est le sujet : pas d'auxiliaire."},
+    {"wrong": "I no understand.", "right": "I don't understand.", "rule": "La négation se construit avec un auxiliaire + not."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Choisis la bonne question", "type": "mcq",
+      "items": [
+        {"q": "___ you from Ireland?", "options": ["Do", "Are"], "answer": 1, "hints": ["Le verbe de la phrase est be from."], "why": "Be from : BE se suffit à lui-même, on l'inverse : Are you from Ireland?"},
+        {"q": "Where ___ your brother work?", "options": ["does", "do"], "answer": 0, "hints": ["Your brother = he."], "why": "3e personne au présent : does."},
+        {"q": "What ___ at the end of the film?", "options": ["did happen", "happened"], "answer": 1, "hints": ["What est-il le sujet de happen ?"], "why": "What est le sujet : pas d'auxiliaire, happened."},
+        {"q": "How ___ times have you been to London?", "options": ["much", "many"], "answer": 1, "hints": ["Times se compte-t-il ?"], "why": "Times est dénombrable : how many."},
+        {"q": "They ___ the answer.", "options": ["didn't know", "didn't knew"], "answer": 0, "hints": ["Après didn't…"], "why": "Didn't + base verbale : know."}
+      ]
+    },
+    {
+      "step": "Manipulate", "title": "Pose la question qui correspond", "type": "gap",
+      "intro": "Trouve la question dont la réponse est le passage indiqué.",
+      "items": [
+        {"before": "(She lives in Cork.) → Where", "verb": "she / live", "after": "?", "answers": ["does she live"], "hints": ["Présent, 3e personne : does."], "why": "Where + does + she + live (base verbale)."},
+        {"before": "(They arrived yesterday.) → When", "verb": "they / arrive", "after": "?", "answers": ["did they arrive"], "hints": ["Prétérit : quel auxiliaire ?"], "why": "When + did + they + arrive."},
+        {"before": "(He is 17.) → How old", "verb": "he / be", "after": "?", "answers": ["is he"], "hints": ["Avec BE, pas de do."], "why": "BE s'inverse avec le sujet : How old is he?"},
+        {"before": "(Tom broke the window.) → Who", "verb": "break", "after": "the window?", "answers": ["broke"], "hints": ["Who remplace Tom, le sujet."], "why": "Question sur le sujet : Who broke the window? Pas d'auxiliaire."},
+        {"before": "(I don't like horror films.) → He likes them, but I", "verb": "négation : like", "after": "them.", "answers": ["don't like", "do not like"], "hints": ["Négation au présent avec I."], "why": "Négation : don't + base verbale."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["What", "you", "are doing", "tonight?"], "error": 1, "fix": "What are you doing tonight?", "hints": ["Regarde l'ordre des mots après What."], "why": "Ordre : mot interrogatif + auxiliaire (are) + sujet + verbe."},
+        {"tokens": ["Did", "you", "watched", "the match?"], "error": 2, "fix": "Did you watch the match?", "hints": ["Après did…"], "why": "Did + base verbale : watch."},
+        {"tokens": ["Who", "does", "live", "in this house?"], "error": 1, "fix": "Who lives in this house?", "hints": ["Who est-il le sujet ?"], "why": "Who est le sujet : pas d'auxiliaire, et le verbe prend le -s : lives."},
+        {"tokens": ["She", "doesn't", "speaks", "French."], "error": 2, "fix": "She doesn't speak French.", "hints": ["Après doesn't…"], "why": "Doesn't + base verbale : speak."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "Prépare ton interview", "type": "write",
+      "task": "Tu vas interviewer une personnalité anglophone que tu admires (sportif, artiste, scientifique…). Écris 6 questions variées (40 à 70 mots en tout).",
+      "min": 40, "max": 70,
+      "criteria": [
+        "J'ai écrit au moins une question fermée et quatre questions ouvertes.",
+        "J'ai utilisé au moins trois auxiliaires différents (do / does / did / is / have / can…).",
+        "J'ai écrit une question sur le sujet (Who / What + verbe).",
+        "Chaque question se termine par un point d'interrogation."
+      ],
+      "toolbox": ["When did you start…?", "Why do you…?", "Have you ever…?", "How often do you…?", "Who inspired you…?", "Can you…?"],
+      "model": "When did you start playing football? Who inspired you when you were a child? How often do you train every week? Have you ever played in front of 80,000 people? Why did you choose to stay in your hometown club? Can you give one piece of advice to young players who dream of becoming professionals?"
+    }
+  ],
+  "checklist": [
+    "Je respecte l'ordre : (wh-) + auxiliaire + sujet + verbe.",
+    "Je choisis le bon auxiliaire selon le temps et le verbe.",
+    "Je fais la différence entre une question sur le sujet et sur le complément.",
+    "Je construis une négation avec auxiliaire + not."
+  ],
+  "related": [
+    {"id": "present-simple-be-ing", "title": "Present simple ou BE + ING ?"},
+    {"id": "preterit", "title": "Le prétérit : raconter au passé"}
+  ]
+}

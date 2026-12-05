@@ -1,0 +1,59 @@
+{
+  "id": "pronouns",
+  "title": "Follow the pronouns",
+  "fr": "Retrouver à qui ou à quoi renvoient they, it, them, which, who… pour ne pas perdre le fil.",
+  "level": "B1",
+  "skill": "CE",
+  "duration": "15 minutes",
+  "status": "a_valider",
+  "why": "Pour éviter les répétitions, l'anglais remplace sans cesse les noms par des pronoms. Si tu ne sais plus à qui renvoie they ou it, tu peux confondre les personnes, les groupes et les idées. Retrouver le référent, c'est garder le fil du texte.",
+  "how": [
+    "Quand tu rencontres un pronom, remonte dans le texte : le référent est presque toujours avant.",
+    "Vérifie l'accord : it / its = une chose, un animal, une idée ; they / them / their = un pluriel ; he / she = une personne.",
+    "Remplace le pronom par ton hypothèse : la phrase garde-t-elle du sens ?",
+    "Attention aux relatifs : who (personne), which (chose), where (lieu), whose (dont, à qui)."
+  ],
+  "example": {
+    "intro": "Voici comment suivre les pronoms dans un court passage :",
+    "lines": [
+      {"en": "The villagers told the travellers about the castle. They said it was haunted.", "note": "They = the villagers (ce sont eux qui racontent). It = the castle (une chose, au singulier)."},
+      {"en": "A ghost appears to visitors who stay after midnight.", "note": "Who renvoie à visitors : ce sont eux qui restent après minuit."},
+      {"en": "Many tourists come for the legend, which has made the town famous.", "note": "Which renvoie à toute l'idée qui précède : la légende."}
+    ]
+  },
+  "activities": [
+    {
+      "title": "À qui ou à quoi renvoie le pronom ?",
+      "type": "match",
+      "prompt": "Pour chaque phrase, choisis le référent du pronom en MAJUSCULES.",
+      "items": [
+        {"text": "The astronauts contacted the engineers because THEY needed new instructions.", "choices": ["the astronauts", "the engineers", "the instructions"], "answer": 0, "why": "Ceux qui ont besoin d'instructions sont ceux qui contactent : les astronautes. Dans une phrase isolée, l'ambiguïté est possible : c'est le contexte qui tranche."},
+        {"text": "The director made a film about the singer, and IT won three awards.", "choices": ["the singer", "the film", "the director"], "answer": 1, "why": "It = une chose : le film (c'est lui qui gagne des prix)."},
+        {"text": "The students interviewed their grandparents, WHO told them about life in the 1960s.", "choices": ["the students", "their grandparents", "the 1960s"], "answer": 1, "why": "Who renvoie au nom juste avant : les grands-parents, qui racontent."},
+        {"text": "Local farmers sell their vegetables at the market. Customers love THEM because they are fresh.", "choices": ["the farmers", "the vegetables", "the customers"], "answer": 1, "why": "Ce qui est frais, ce sont les légumes : them = the vegetables."},
+        {"text": "The museum opened a new room, WHICH is dedicated to Scottish legends.", "choices": ["the museum", "a new room", "Scottish legends"], "answer": 1, "why": "Which renvoie à a new room : c'est la salle qui est consacrée aux légendes."},
+        {"text": "Emma lent her laptop to Jack because HIS was broken.", "choices": ["Emma's laptop", "Jack's laptop", "Jack"], "answer": 1, "why": "His = le sien à lui : l'ordinateur de Jack."}
+      ]
+    },
+    {
+      "title": "Suis les pronoms dans un texte",
+      "type": "match",
+      "transfer": true,
+      "prompt": "Lis le texte, puis retrouve le référent de chaque pronom.",
+      "context": "In 2019, two teenagers from Leeds created an app to help elderly people who live alone. It connects them with young volunteers in their area. The volunteers visit them once a week, and they often become friends. The idea was so successful that the city council decided to support it.",
+      "items": [
+        {"text": "It connects them…", "choices": ["the app", "the city council", "Leeds"], "answer": 0, "why": "It (singulier, une chose) = the app."},
+        {"text": "It connects THEM…", "choices": ["the teenagers", "elderly people", "the volunteers"], "answer": 1, "why": "Them = les personnes âgées qui vivent seules : l'appli les met en relation avec des bénévoles."},
+        {"text": "…young volunteers in THEIR area.", "choices": ["the elderly people's area", "the council's area", "the app's area"], "answer": 0, "why": "Their = le quartier des personnes âgées."},
+        {"text": "…and THEY often become friends.", "choices": ["the teenagers who created the app", "the volunteers and the elderly people", "the city council"], "answer": 1, "why": "They = les bénévoles et les personnes qu'ils visitent."},
+        {"text": "…decided to support IT.", "choices": ["the idea", "the city council", "the week"], "answer": 0, "why": "It renvoie à the idea (l'appli et son projet)."}
+      ]
+    }
+  ],
+  "takeaway": [
+    "Le référent d'un pronom se trouve presque toujours avant lui.",
+    "Vérifie l'accord : it (singulier, chose), they / them (pluriel), he / she (personne).",
+    "Who = personne, which = chose ou idée, whose = possession.",
+    "Si deux référents sont possibles, c'est le sens général du passage qui décide."
+  ]
+}

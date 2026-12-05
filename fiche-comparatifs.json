@@ -1,0 +1,123 @@
+{
+  "id": "comparatifs",
+  "title": "Comparer : comparatifs et superlatifs",
+  "rubric": "toolbox",
+  "group": "Structures",
+  "level": "A2",
+  "status": "a_valider",
+  "goal": "Comparer deux lieux, deux personnes ou deux choix, et dire ce qui est « le plus » ou « le moins » dans un groupe.",
+  "learn": [
+    "Former le comparatif de supériorité selon la longueur de l'adjectif.",
+    "Exprimer l'égalité (as … as) et l'infériorité (less … than, not as … as).",
+    "Former le superlatif (the …-est, the most …).",
+    "Retenir les formes irrégulières : good, bad, far."
+  ],
+  "observe": {
+    "intro": "Deux élèves hésitent entre deux destinations pour leur voyage scolaire. Ils comparent :",
+    "text": [
+      "Edinburgh is smaller than London, so it's easier to visit on foot.",
+      "London is more expensive than Edinburgh, but it has more museums.",
+      "The weather in Scotland is not as warm as in the south of England.",
+      "For me, Edinburgh Castle is the most impressive place in the UK!"
+    ],
+    "question": "Comment sont formés smaller et easier, et pourquoi dit-on more expensive ? Que signale the most ?",
+    "answer": "Small et easy sont des adjectifs courts : on ajoute -er (et y devient i). Expensive est long : on met more devant. Not as … as compare en disant « moins / pas aussi ». The most impressive est un superlatif : on compare un lieu à tous les autres du groupe."
+  },
+  "when": {
+    "title": "Quelle structure choisir ?",
+    "intro": "Tout dépend de ce que tu veux dire : plus, autant, moins… ou le plus de tous.",
+    "rows": [
+      {"situation": "Supériorité (plus … que)", "example": "Glasgow is bigger than Edinburgh.", "why": "Adjectif court : -er + than."},
+      {"situation": "Supériorité avec un adjectif long", "example": "This castle is more famous than that one.", "why": "Adjectif de 2 syllabes ou plus : more + adjectif + than."},
+      {"situation": "Égalité (aussi … que)", "example": "The test was as difficult as the last one.", "why": "As + adjectif + as, quelle que soit la longueur."},
+      {"situation": "Infériorité (moins … que)", "example": "This film is less scary than the book. / … not as scary as the book.", "why": "Less + adjectif + than, ou not as … as (plus naturel à l'oral)."},
+      {"situation": "Superlatif (le plus / le moins)", "example": "Ben Nevis is the highest mountain in the UK.", "why": "On compare à tout un groupe : the …-est / the most / the least."}
+    ]
+  },
+  "build": {
+    "title": "Comment les construire ?",
+    "rule": "Adjectif court : -ER than / the -EST. Adjectif long : MORE … than / the MOST …",
+    "rows": [
+      {"form": "Adjectif court (1 syllabe)", "pattern": "adj + -er than / the adj + -est", "example": "old → older than → the oldest"},
+      {"form": "2 syllabes en -y", "pattern": "y → ier / iest", "example": "happy → happier → the happiest"},
+      {"form": "Adjectif long", "pattern": "more + adj + than / the most + adj", "example": "beautiful → more beautiful → the most beautiful"},
+      {"form": "Irréguliers", "pattern": "à apprendre par cœur", "example": "good → better → the best ; bad → worse → the worst ; far → further → the furthest"}
+    ],
+    "notes": [
+      "Consonne finale doublée après une voyelle courte : big → bigger, hot → hottest.",
+      "E final : on ajoute seulement -r / -st : nice → nicer → the nicest.",
+      "Après un superlatif, on utilise in pour un lieu ou un groupe : the best player in the team (et non of the team)."
+    ]
+  },
+  "compare": {
+    "title": "Comparatif ou superlatif ?",
+    "intro": "Le comparatif met deux éléments face à face. Le superlatif place un élément au sommet de tout un groupe.",
+    "cols": [
+      {"label": "Comparatif", "idea": "2 éléments : A par rapport à B", "markers": ["than", "taller than", "more modern than", "as … as", "less … than"]},
+      {"label": "Superlatif", "idea": "1 élément parmi tout un groupe", "markers": ["the", "the tallest", "the most modern", "the least", "in the world", "of all"]}
+    ],
+    "trap": "On ne combine jamais more et -er : more bigger ✗ → bigger. Et en anglais, « que » après un comparatif se dit than, jamais that.",
+    "variant": "Pour far, farther / farthest (distance physique) et further / furthest existent tous les deux. Further s'emploie aussi au sens de « supplémentaire » : further information."
+  },
+  "mistakes": [
+    {"wrong": "London is more big than Edinburgh.", "right": "London is bigger than Edinburgh.", "rule": "Big est court : bigger, avec doublement du g."},
+    {"wrong": "This exam was more easier.", "right": "This exam was easier.", "rule": "Jamais more + -er en même temps."},
+    {"wrong": "She is taller that her brother.", "right": "She is taller than her brother.", "rule": "« Que » après un comparatif = than."},
+    {"wrong": "It's the more beautiful city of Scotland.", "right": "It's the most beautiful city in Scotland.", "rule": "Superlatif : the most ; et in devant un lieu."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Choisis la bonne forme", "type": "mcq",
+      "items": [
+        {"q": "The Seine is ___ than the Thames.", "options": ["longer", "more long"], "answer": 0, "hints": ["Long a combien de syllabes ?"], "why": "Long est un adjectif court : longer."},
+        {"q": "This museum is ___ than the castle.", "options": ["more interesting", "interestinger"], "answer": 0, "hints": ["Interesting est un adjectif long."], "why": "Adjectif long : more interesting."},
+        {"q": "Today is ___ day of the year!", "options": ["the hottest", "the most hot"], "answer": 0, "hints": ["Hot est court… et attention à l'orthographe."], "why": "Superlatif d'un adjectif court : the hottest (t doublé)."},
+        {"q": "My new phone is ___ than my old one.", "options": ["gooder", "better"], "answer": 1, "hints": ["Good fait partie des irréguliers."], "why": "Good – better – the best."},
+        {"q": "The film is not ___ good ___ the book.", "options": ["as … as", "more … than"], "answer": 0, "hints": ["Not … good … : quelle structure accepte not devant ?"], "why": "Not as … as exprime l'infériorité : pas aussi bien que."}
+      ]
+    },
+    {
+      "step": "Apply", "title": "Complète avec la bonne forme de l'adjectif", "type": "gap",
+      "items": [
+        {"before": "Scotland is", "verb": "cold (+)", "after": "than the south of France.", "answers": ["colder"], "hints": ["(+) = supériorité.", "Cold est court."], "why": "Adjectif court : colder than."},
+        {"before": "For many tourists, Loch Ness is", "verb": "famous (+ superlatif)", "after": "lake in Scotland.", "answers": ["the most famous"], "hints": ["Superlatif d'un adjectif long."], "why": "Famous a deux syllabes (et ne finit pas en -y) : the most famous."},
+        {"before": "This summer was", "verb": "dry (+)", "after": "than last year.", "answers": ["drier", "dryer"], "hints": ["Dry finit par consonne + y."], "why": "Dry → drier (dryer est aussi accepté pour l'adjectif)."},
+        {"before": "That was", "verb": "bad (+ superlatif)", "after": "storm in ten years.", "answers": ["the worst"], "hints": ["Bad est irrégulier."], "why": "Bad – worse – the worst."},
+        {"before": "Her accent is", "verb": "strong (=)", "after": "his.", "answers": ["as strong as"], "hints": ["(=) = égalité."], "why": "Égalité : as strong as."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["Glasgow", "is", "more bigger", "than Edinburgh."], "error": 2, "fix": "Glasgow is bigger than Edinburgh.", "hints": ["Big est court."], "why": "Big → bigger, sans more."},
+        {"tokens": ["My sister", "is older", "that", "me."], "error": 2, "fix": "My sister is older than me.", "hints": ["Comment dit-on « que » après un comparatif ?"], "why": "Than après un comparatif."},
+        {"tokens": ["It's", "the most cheap", "hotel in town."], "error": 1, "fix": "It's the cheapest hotel in town.", "hints": ["Cheap est un adjectif court."], "why": "Adjectif court : the cheapest."},
+        {"tokens": ["She is", "the best student", "of", "the class."], "error": 2, "fix": "She is the best student in the class.", "hints": ["Après un superlatif, devant un groupe ou un lieu…"], "why": "Superlatif + in + groupe ou lieu : in the class."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi d'écrire", "type": "write",
+      "task": "Ta classe doit choisir entre deux destinations pour un voyage (par exemple Dublin et Édimbourg, ou deux villes de ton choix). Écris un message de 50 à 70 mots pour convaincre la classe, en comparant les deux.",
+      "min": 50, "max": 70,
+      "criteria": [
+        "J'ai utilisé au moins deux comparatifs de supériorité (court et long).",
+        "J'ai utilisé une structure d'égalité ou d'infériorité.",
+        "J'ai utilisé au moins un superlatif.",
+        "J'ai terminé par mon choix et une raison (because…)."
+      ],
+      "toolbox": ["… is smaller than…", "… is more exciting than…", "… is not as … as…", "… is the best place to…", "That's why I think…"],
+      "model": "Dublin and Edinburgh are both great, but I prefer Edinburgh. It's smaller than Dublin, so we can visit everything on foot, and it's more surprising: there are castles, hills and secret streets. Dublin is not as expensive, I know. But Edinburgh has the most beautiful views in the UK, and the ghost tours are the best way to practise our English. That's why I vote for Edinburgh!"
+    }
+  ],
+  "checklist": [
+    "Je choisis -er ou more selon la longueur de l'adjectif.",
+    "Je sais exprimer l'égalité et l'infériorité.",
+    "Je forme le superlatif et j'utilise in après.",
+    "Je connais good / bad / far et leurs formes irrégulières."
+  ],
+  "related": [
+    {"id": "opinion", "title": "Donner et justifier son opinion"},
+    {"id": "quantifieurs", "title": "Some, any, much, many : les quantifieurs"}
+  ]
+}

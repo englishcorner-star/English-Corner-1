@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <main>
@@ -43,7 +43,7 @@ a.f:hover{transform:translateY(-3px)}
 </div></section>
 </main>
 
-<script src="assets/js/site.js"></script>
+<script src="site.js"></script>
 <script>
 {
   const {esc, frame, data, deco} = EC;
@@ -61,7 +61,7 @@ a.f:hover{transform:translateY(-3px)}
       return f.ready ? `<a class="f" href="fiche.html#${esc(f.id)}"><h3>${esc(f.title)}</h3>${meta}</a>` : `<div class="f soon"><h3>${esc(f.title)}</h3>${meta}</div>`;
     }).join('')}</div></div>`).join('');
   };
-  data('data/fiches/index.json').then(d => { all = d.fiches; draw(); }).catch(() => box.innerHTML = '<p>Les fiches n\'ont pas pu être chargées.</p>');
+  data('fiches-index.json').then(d => { all = d.fiches; draw(); }).catch(() => box.innerHTML = '<p>Les fiches n\'ont pas pu être chargées.</p>');
   q.addEventListener('input', draw); lv.addEventListener('change', draw);
 }
 </script>

@@ -1,0 +1,116 @@
+{
+ "id": "facts",
+ "title": "Facts or opinions?",
+ "fr": "Distinguer ce qui est affirmé et vérifiable de ce qui est pensé, jugé ou supposé.",
+ "level": "B1–B2",
+ "skill": "CE / CO",
+ "duration": "20 minutes",
+ "status": "a_valider",
+ "why": "Un article, une publicité ou une vidéo mélange souvent des faits (vérifiables) et des opinions (des jugements). Savoir les distinguer, c'est comprendre le point de vue de l'auteur, repérer quand on cherche à te convaincre et ne pas prendre un avis pour une vérité.",
+ "how": [
+  "Un fait peut être vérifié : une date, un chiffre, un événement, une action.",
+  "Une opinion contient souvent un jugement : adjectifs évaluatifs (amazing, terrible, best), verbes d'opinion (I think, believe), modaux (should, must).",
+  "Une hypothèse contient souvent may, might, could, probably, it is likely that.",
+  "Demande-toi : est-ce qu'on pourrait prouver cette phrase ?"
+ ],
+ "example": {
+  "intro": "Observe comment classer ces phrases extraites d'un article sur une marque américaine :",
+  "lines": [
+   {
+    "en": "The company opened its first store in Seattle in 1971.",
+    "note": "Fait : une date, un lieu, un événement. On peut le vérifier."
+   },
+   {
+    "en": "Its coffee is the best in the world.",
+    "note": "Opinion : the best est un jugement, impossible à prouver."
+   },
+   {
+    "en": "The brand may open 500 new stores in Asia next year.",
+    "note": "Hypothèse : may indique que ce n'est pas certain."
+   },
+   {
+    "en": "Some customers believe the prices are too high.",
+    "note": "Attention : c'est un fait que certains clients le pensent… mais ce qu'ils pensent reste une opinion. L'auteur rapporte un avis."
+   }
+  ]
+ },
+ "activities": [
+  {
+   "title": "Fait, opinion ou hypothèse ?",
+   "type": "match",
+   "prompt": "Classe chaque phrase. Cherche les indices : chiffres, dates, adjectifs de jugement, modaux.",
+   "choices": [
+    "Fait",
+    "Opinion",
+    "Hypothèse"
+   ],
+   "items": [
+    {
+     "text": "The BBC was founded in 1922.",
+     "answer": 0,
+     "why": "Une date et un événement : vérifiable."
+    },
+    {
+     "text": "British TV series are much funnier than American ones.",
+     "answer": 1,
+     "why": "Funnier est un jugement personnel."
+    },
+    {
+     "text": "Streaming platforms might replace traditional TV within ten years.",
+     "answer": 2,
+     "why": "Might : une possibilité, pas une certitude."
+    },
+    {
+     "text": "The first episode of Doctor Who was broadcast in 1963.",
+     "answer": 0,
+     "why": "Une date et un événement : vérifiable."
+    },
+    {
+     "text": "Teenagers should spend less time watching screens.",
+     "answer": 1,
+     "why": "Should exprime ce que l'auteur pense qu'il faudrait faire : un avis."
+    },
+    {
+     "text": "It is likely that ticket prices will rise again.",
+     "answer": 2,
+     "why": "It is likely that = c'est probable : hypothèse."
+    },
+    {
+     "text": "This advert is the most creative of the year.",
+     "answer": 1,
+     "why": "The most creative : jugement de valeur."
+    }
+   ]
+  },
+  {
+   "title": "Repère les mots qui révèlent une opinion",
+   "type": "select",
+   "transfer": true,
+   "prompt": "Dans ce texte publicitaire, surligne les mots qui expriment un jugement ou une opinion (au moins 6).",
+   "text": "Our new sneakers are simply amazing. Made from recycled plastic, they are the [most comfortable] shoes you will ever wear. Each pair is produced in Portugal. We believe that everyone deserves stylish and responsible fashion. Don't miss this incredible offer: you should order yours today!",
+   "targets": [
+    "amazing",
+    "most comfortable",
+    "believe",
+    "deserves",
+    "stylish",
+    "incredible",
+    "should",
+    "simply"
+   ],
+   "traps": {
+    "recycled": "Recycled est ici une information vérifiable (la matière des chaussures), pas une opinion.",
+    "portugal": "Produced in Portugal est un fait : un lieu de fabrication vérifiable."
+   },
+   "min": 6,
+   "otherNote": "vérifie : ce mot exprime-t-il un jugement ?",
+   "explain": "Les seuls faits du texte : les chaussures sont en plastique recyclé et fabriquées au Portugal. Tout le reste cherche à te convaincre d'acheter."
+  }
+ ],
+ "takeaway": [
+  "Un fait se vérifie ; une opinion se discute.",
+  "Indices d'opinion : adjectifs évaluatifs, superlatifs, I think / believe, should / must.",
+  "Indices d'hypothèse : may, might, could, probably, it is likely that.",
+  "Rapporter l'opinion de quelqu'un (Some people believe…) n'en fait pas un fait."
+ ]
+}

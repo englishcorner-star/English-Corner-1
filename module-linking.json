@@ -1,0 +1,178 @@
+{
+ "id": "linking",
+ "title": "Spot linking words",
+ "fr": "Utiliser les connecteurs pour suivre la logique d'un texte et anticiper la suite.",
+ "level": "A2–B2",
+ "skill": "CE / CO",
+ "duration": "20 minutes",
+ "status": "a_valider",
+ "why": "Les connecteurs sont des panneaux de signalisation : ils annoncent ce qui va suivre. However annonce un virage, because une explication, for instance un exemple. Même si tu ne comprends pas une phrase entière, le connecteur te dit quel rôle elle joue dans le raisonnement.",
+ "how": [
+  "Surligne les connecteurs dans le texte.",
+  "Pour chacun, demande-toi quelle relation il annonce : cause, conséquence, opposition, ajout, exemple…",
+  "Utilise-le pour anticiper : après however, attends-toi à une idée qui contraste.",
+  "Reconstruis la logique du texte : idée → cause → conséquence → nuance."
+ ],
+ "example": {
+  "intro": "Observe ce que chaque connecteur annonce :",
+  "lines": [
+   {
+    "en": "Fast fashion is cheap. However, it has a huge environmental cost.",
+    "note": "However annonce une opposition : après un point positif (cheap), on attend un point négatif."
+   },
+   {
+    "en": "Clothes are thrown away quickly because they are poorly made.",
+    "note": "Because annonce la cause : pourquoi les vêtements sont jetés."
+   },
+   {
+    "en": "As a result, landfills are full of textiles.",
+    "note": "As a result annonce la conséquence de ce qui précède."
+   },
+   {
+    "en": "Some brands, such as second-hand platforms, offer alternatives.",
+    "note": "Such as annonce un exemple."
+   }
+  ]
+ },
+ "activities": [
+  {
+   "title": "Quelle relation annonce le connecteur ?",
+   "type": "match",
+   "prompt": "Associe chaque connecteur à la relation qu'il exprime.",
+   "choices": [
+    "cause",
+    "conséquence",
+    "opposition",
+    "ajout",
+    "concession",
+    "exemple",
+    "but",
+    "conclusion"
+   ],
+   "items": [
+    {
+     "text": "because / since / due to",
+     "answer": 0,
+     "why": "Ils introduisent une cause."
+    },
+    {
+     "text": "therefore / as a result / so",
+     "answer": 1,
+     "why": "Ils introduisent une conséquence."
+    },
+    {
+     "text": "however / whereas / unlike",
+     "answer": 2,
+     "why": "Ils opposent deux idées."
+    },
+    {
+     "text": "moreover / furthermore / in addition",
+     "answer": 3,
+     "why": "Ils ajoutent un argument."
+    },
+    {
+     "text": "although / even though / despite",
+     "answer": 4,
+     "why": "Ils admettent un point sans changer la conclusion."
+    },
+    {
+     "text": "for instance / such as / for example",
+     "answer": 5,
+     "why": "Ils annoncent un exemple."
+    },
+    {
+     "text": "in order to / so as to / to",
+     "answer": 6,
+     "why": "Ils expriment un but."
+    },
+    {
+     "text": "to sum up / overall / all in all",
+     "answer": 7,
+     "why": "Ils annoncent une conclusion."
+    }
+   ]
+  },
+  {
+   "title": "Anticipe la suite",
+   "type": "match",
+   "prompt": "Grâce au connecteur, choisis la suite la plus logique.",
+   "items": [
+    {
+     "text": "Online shopping is very convenient. However, …",
+     "choices": [
+      "it can hurt small local shops.",
+      "it saves a lot of time.",
+      "it is available 24 hours a day."
+     ],
+     "answer": 0,
+     "why": "However annonce un contraste : après un avantage, un inconvénient."
+    },
+    {
+     "text": "Many students feel tired in the morning because …",
+     "choices": [
+      "they go to bed too late.",
+      "they get good marks.",
+      "school starts at 8."
+     ],
+     "answer": 0,
+     "why": "Because annonce une cause : pourquoi ils sont fatigués (school starts at 8 est possible, mais they go to bed too late est la cause la plus directe)."
+    },
+    {
+     "text": "The city has built new cycle lanes. As a result, …",
+     "choices": [
+      "more people now cycle to work.",
+      "cars are cheaper.",
+      "it rains less."
+     ],
+     "answer": 0,
+     "why": "As a result annonce une conséquence logique des pistes cyclables."
+    },
+    {
+     "text": "Although the tickets were expensive, …",
+     "choices": [
+      "the concert was sold out.",
+      "nobody came.",
+      "the singer was ill."
+     ],
+     "answer": 0,
+     "why": "Although : on attendrait que les prix fassent fuir le public… et pourtant, c'est complet."
+    },
+    {
+     "text": "Recycling is important. Moreover, …",
+     "choices": [
+      "it creates jobs.",
+      "it is sometimes complicated.",
+      "nobody does it."
+     ],
+     "answer": 0,
+     "why": "Moreover ajoute un argument dans le même sens : un autre avantage."
+    }
+   ]
+  },
+  {
+   "title": "Repère les connecteurs dans un texte",
+   "type": "select",
+   "transfer": true,
+   "prompt": "Nouveau document : surligne tous les connecteurs (au moins 5). Ensuite, relis seulement les connecteurs : retrouves-tu le raisonnement du texte ?",
+   "text": "Fast fashion brands produce new collections every week. [As a result], consumers buy more clothes than ever. Moreover, these clothes are often made in poor conditions. Although some companies promise to change, progress is slow. However, young people are starting to react: [for example], second-hand apps are becoming very popular. Therefore, the industry may have to transform itself [in order to] survive.",
+   "targets": [
+    "as a result",
+    "moreover",
+    "although",
+    "however",
+    "for example",
+    "therefore",
+    "in order to"
+   ],
+   "traps": {},
+   "min": 5,
+   "explain": "La logique du texte : une cause (nouvelles collections) → une conséquence (on achète plus) → un ajout (mauvaises conditions) → une concession (promesses) → une opposition (les jeunes réagissent) → un exemple → une conclusion (l'industrie doit changer)."
+  }
+ ],
+ "takeaway": [
+  "Un connecteur annonce le rôle de la phrase qui suit.",
+  "Les relations à connaître : cause, conséquence, opposition, ajout, concession, exemple, but, conclusion.",
+  "Relire seulement les connecteurs permet de retrouver le plan d'un texte.",
+  "Les mêmes connecteurs t'aideront à organiser tes propres productions."
+ ]
+}

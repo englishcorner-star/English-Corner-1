@@ -1,0 +1,123 @@
+{
+  "id": "opposition-concession",
+  "title": "Nuancer : however, whereas, although, despite",
+  "rubric": "toolbox",
+  "group": "Connecteurs",
+  "level": "B1–B2",
+  "status": "a_valider",
+  "goal": "Rendre ton opinion plus convaincante en reconnaissant les limites ou en opposant deux idées, au lieu de juxtaposer des phrases.",
+  "learn": [
+    "Distinguer opposition (deux idées qui contrastent) et concession (une idée qui n'empêche pas l'autre).",
+    "Utiliser however, whereas / while, although / even though, despite / in spite of.",
+    "Construire correctement la phrase après chaque connecteur (proposition ou nom ?).",
+    "Placer la ponctuation correctement."
+  ],
+  "observe": {
+    "intro": "Voici la critique d'un film de science-fiction publiée par un élève sur un blog :",
+    "text": [
+      "Although the film is nearly three hours long, I never got bored.",
+      "The special effects are breathtaking. However, the dialogues sound a bit artificial.",
+      "The first astronaut is calm and rational, whereas her partner panics all the time.",
+      "Despite a few scientific errors, it's one of the best space films I've ever seen."
+    ],
+    "question": "Repère les quatre connecteurs. Lesquels relient deux idées dans la même phrase ? Que suit despite, à la différence de although ?",
+    "answer": "although, whereas et despite relient deux idées dans la même phrase ; however commence une nouvelle phrase et se suit d'une virgule. Although est suivi d'une proposition complète (sujet + verbe : the film is…), alors que despite est suivi d'un nom (a few scientific errors)."
+  },
+  "when": {
+    "title": "Quel connecteur choisir ?",
+    "intro": "Opposer, c'est mettre deux éléments face à face. Concéder, c'est admettre un point… qui ne change pas ta conclusion.",
+    "rows": [
+      {"situation": "Opposition entre deux phrases", "example": "Mars is fascinating. However, living there seems impossible.", "why": "However (cependant) ouvre la 2e phrase, suivi d'une virgule."},
+      {"situation": "Contraste entre deux éléments comparables", "example": "The book is optimistic, whereas the film is very dark.", "why": "Whereas / while (alors que) met deux éléments en parallèle."},
+      {"situation": "Concession + proposition", "example": "Although it was expensive, the trip was worth it.", "why": "Although / even though + sujet + verbe."},
+      {"situation": "Concession + nom ou V-ING", "example": "Despite the rain, the launch went ahead.", "why": "Despite / in spite of + nom (ou verbe en -ING), jamais + proposition."}
+    ]
+  },
+  "build": {
+    "title": "La construction après chaque connecteur",
+    "rule": "ALTHOUGH / EVEN THOUGH + sujet + verbe. DESPITE / IN SPITE OF + nom ou V-ING. HOWEVER, en début de phrase.",
+    "rows": [
+      {"form": "although / even though", "pattern": "+ proposition (sujet + verbe)", "example": "Even though she was scared, she spoke first."},
+      {"form": "despite / in spite of", "pattern": "+ nom / + V-ING", "example": "Despite being scared, she spoke first."},
+      {"form": "however", "pattern": "Phrase 1. However, phrase 2.", "example": "It's a great idea. However, it's too expensive."},
+      {"form": "whereas / while", "pattern": "Proposition 1, whereas proposition 2", "example": "I love sci-fi, whereas my sister prefers comedies."}
+    ],
+    "notes": [
+      "Even though est plus fort que although : « même si, et pourtant c'est bien le cas ».",
+      "Despite the fact that + proposition existe, mais c'est lourd : préfère although.",
+      "Et but ? But relie deux idées de façon simple, sans la nuance ni le registre de however."
+    ]
+  },
+  "compare": {
+    "title": "Although ou despite ?",
+    "intro": "Ces deux connecteurs ont le même sens. Seule la construction change.",
+    "cols": [
+      {"label": "although / even though", "idea": "+ sujet + verbe", "markers": ["Although it was raining,…", "Although he is young,…", "Even though they lost,…"]},
+      {"label": "despite / in spite of", "idea": "+ nom ou V-ING", "markers": ["Despite the rain,…", "Despite his age,…", "In spite of losing,…"]}
+    ],
+    "trap": "Jamais despite of : on dit despite ou in spite of. Et ne mets pas but après although : Although it was late, but we stayed ✗ → Although it was late, we stayed.",
+    "variant": "While s'emploie comme whereas pour opposer, mais il peut aussi vouloir dire « pendant que » : regarde le contexte."
+  },
+  "mistakes": [
+    {"wrong": "Despite it was raining, we went out.", "right": "Although it was raining, we went out.", "rule": "Despite est suivi d'un nom, pas d'une proposition."},
+    {"wrong": "Despite of the cold, they slept outside.", "right": "Despite the cold, they slept outside.", "rule": "Despite sans of (ou in spite of)."},
+    {"wrong": "Although he trained hard, but he lost.", "right": "Although he trained hard, he lost.", "rule": "Un seul connecteur de concession : pas de but en plus."},
+    {"wrong": "The idea is good, however it is too expensive.", "right": "The idea is good. However, it is too expensive.", "rule": "However commence une nouvelle phrase (ou suit un point-virgule) et prend une virgule."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Choisis le bon connecteur", "type": "mcq",
+      "items": [
+        {"q": "___ the long journey, the astronauts felt great.", "options": ["Although", "Despite"], "answer": 1, "hints": ["Qu'est-ce qui suit : une proposition ou un nom ?"], "why": "The long journey est un nom : despite."},
+        {"q": "___ the mission was risky, she volunteered.", "options": ["Although", "Despite"], "answer": 0, "hints": ["The mission was risky : sujet + verbe ?"], "why": "Proposition complète (sujet + verbe) : although."},
+        {"q": "Robots don't need food. ___, they need energy.", "options": ["However", "Whereas"], "answer": 0, "hints": ["Le connecteur commence une nouvelle phrase."], "why": "En début de phrase, suivi d'une virgule : however."},
+        {"q": "Mars is cold and dry, ___ Earth is full of water.", "options": ["whereas", "despite"], "answer": 0, "hints": ["On compare deux planètes en parallèle."], "why": "Contraste entre deux éléments comparables : whereas."},
+        {"q": "She went to school ___ feeling ill.", "options": ["although", "in spite of"], "answer": 1, "hints": ["Feeling est un verbe en -ING."], "why": "+ V-ING : in spite of (ou despite)."}
+      ]
+    },
+    {
+      "step": "Manipulate", "title": "Reformule avec le connecteur indiqué", "type": "gap",
+      "intro": "Complète la phrase pour garder le même sens.",
+      "items": [
+        {"before": "(It was late, but we kept talking.) →", "verb": "although", "after": "it was late, we kept talking.", "answers": ["although"], "hints": ["It was late est une proposition."], "why": "Although + proposition, puis la proposition principale, sans but."},
+        {"before": "(The weather was bad, but the rocket took off.) → Despite", "verb": "nom", "after": ", the rocket took off.", "answers": ["the bad weather"], "hints": ["Transforme la proposition en groupe nominal : the + adjectif + nom."], "why": "Despite + nom : the bad weather."},
+        {"before": "(He is rich, but he isn't happy.) → Even though", "verb": "proposition", "after": ", he isn't happy.", "answers": ["he is rich", "he's rich"], "hints": ["Even though + sujet + verbe."], "why": "Even though he is rich, he isn't happy."},
+        {"before": "(She failed, but she tried again.) → In spite of", "verb": "V-ING", "after": ", she tried again.", "answers": ["failing", "her failure"], "hints": ["In spite of + verbe en -ING."], "why": "In spite of + V-ING : failing (ou un nom : her failure)."},
+        {"before": "(I like the book. I don't like the film.) → I like the book,", "verb": "opposition", "after": "I don't like the film.", "answers": ["whereas", "while", "but"], "hints": ["Deux éléments mis en parallèle dans la même phrase."], "why": "Whereas (ou while) oppose deux éléments comparables. But est correct mais moins nuancé."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["Despite", "it was expensive,", "we bought it."], "error": 0, "fix": "Although it was expensive, we bought it.", "hints": ["Qu'est-ce qui suit le connecteur ?"], "why": "Une proposition suit : il faut although."},
+        {"tokens": ["In spite", "the noise,", "I fell asleep."], "error": 0, "fix": "In spite of the noise, I fell asleep.", "hints": ["Il manque un petit mot."], "why": "In spite of (avec of)."},
+        {"tokens": ["Although", "she was tired,", "but", "she finished her essay."], "error": 2, "fix": "Although she was tired, she finished her essay.", "hints": ["Un mot fait double emploi."], "why": "Pas de but après une proposition en although."},
+        {"tokens": ["Despite of", "his fear,", "he climbed the ladder."], "error": 0, "fix": "Despite his fear, he climbed the ladder.", "hints": ["Regarde bien le connecteur."], "why": "Despite s'emploie sans of."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi d'écrire", "type": "write",
+      "task": "Écris une courte critique (70 à 100 mots) d'un film, d'une série ou d'un livre de science-fiction. Donne ton avis en le nuançant : reconnais au moins un défaut, mais défends ta conclusion.",
+      "min": 70, "max": 100,
+      "criteria": [
+        "J'ai utilisé although ou even though avec une proposition.",
+        "J'ai utilisé despite ou in spite of avec un nom ou un V-ING.",
+        "J'ai utilisé however en début de phrase, avec une virgule.",
+        "Ma conclusion donne clairement mon avis final."
+      ],
+      "toolbox": ["Although the story is…", "Despite its length,…", "However,…", "whereas…", "Overall, I would recommend…"],
+      "model": "I watched a film about a crew trying to reach a distant planet. Although the beginning is slow, the tension never stops after the first hour. The visual effects are stunning, whereas the soundtrack is quite discreet. However, some characters are not developed enough, and I didn't care much about them. Despite these weaknesses, the film asks fascinating questions about loneliness and hope. Overall, I would recommend it to anyone who loves science and big emotions."
+    }
+  ],
+  "checklist": [
+    "Je distingue opposition et concession.",
+    "Je mets une proposition après although et un nom après despite.",
+    "Je place however en début de phrase avec une virgule.",
+    "J'utilise ces connecteurs pour nuancer mon opinion."
+  ],
+  "related": [
+    {"id": "opinion", "title": "Donner et justifier son opinion"},
+    {"id": "comparatifs", "title": "Comparer : comparatifs et superlatifs"}
+  ]
+}

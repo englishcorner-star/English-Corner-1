@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategy Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<style>
+.lhead{background:var(--strat);color:var(--strat-ink)}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}
+.crumb a{color:inherit}
+.lhead .sub{font-size:20px;margin:.3em 0 0}
+.lhead .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.lhead .chip{background:color-mix(in srgb,var(--paper) 65%,transparent);color:inherit}
+.stepper{display:flex;gap:8px;overflow-x:auto;padding:18px 2px 14px;scroll-snap-type:x proximity}
+.stepper button{flex:none;display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:var(--paper);border-radius:18px;padding:8px 14px 8px 8px;text-align:left;font-weight:400;scroll-snap-align:center}
+.stepper b{display:block;font-size:15px}
+.stepper small{display:block;font-size:13px;color:var(--muted)}
+.sn{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--bg);font-weight:800;flex:none}
+.stepper .past .sn{background:var(--strat);color:var(--strat-ink)}
+.stepper .on{border-color:var(--strat-ink);background:var(--strat)}
+.stepper .on .sn{background:var(--strat-ink);color:var(--strat)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3.5vw,36px);box-shadow:var(--shadow);outline:none}
+.panel h2{font-size:clamp(24px,3vw,30px)}
+.nextprev{display:flex;justify-content:space-between;gap:12px;margin:18px 0 0;flex-wrap:wrap}
+.titlecard{border:2px dashed var(--strat-ink);border-radius:20px;padding:18px 22px;margin:8px 0 18px;max-width:640px}
+.titlecard p{font-family:Fraunces,serif;font-size:clamp(22px,3vw,30px);font-weight:600;margin:4px 0 0}
+textarea{width:100%;resize:vertical}
+.tipbox{margin:12px 0;background:var(--hint-bg);border-radius:16px;padding:10px 16px}
+.tipbox summary{cursor:pointer;font-weight:700;display:flex;gap:8px;align-items:center}
+.tipbox p{margin:.6em 0 .2em}
+</style>
+<section class="band lhead" id="lhead"><div class="wrap" id="lwrap"><p>Chargement du module…</p></div></section>
+
+<style>
+.doc{background:var(--bg);border-radius:20px;padding:20px clamp(16px,3vw,28px);margin:16px 0;font-size:18px;line-height:1.85}
+.doc h3{font-size:24px;margin-bottom:.5em}
+.doc-type{font-size:13px;font-weight:800;color:var(--muted);margin:0}
+.w{font:inherit;color:inherit;background:none;border:0;padding:1px 2px;margin:0 -2px;border-radius:6px;min-height:0;cursor:pointer;display:inline;font-weight:400;line-height:inherit}
+span.w{cursor:auto}
+button.w:hover{background:var(--line)}
+.m-known{background:var(--level)!important;box-shadow:0 2px 0 var(--level-ink)}
+.m-transparent{background:var(--sound)!important;box-shadow:0 2px 0 var(--sound-ink)}
+.m-connector{background:var(--strat)!important;box-shadow:0 2px 0 var(--strat-ink)}
+.w.miss{outline:2px dashed var(--sound-ink);outline-offset:1px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:76px;z-index:4;background:var(--paper);padding:8px 0}
+.tool{border-color:var(--line);font-size:15px}
+.tool.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.sw{width:18px;height:18px;border-radius:6px;display:inline-block}
+.checks2{display:flex;gap:10px;flex-wrap:wrap}
+.fb{margin-top:12px;padding:12px 16px;border-radius:14px}
+.fb.ok{background:var(--ok-bg)}.fb.ko{background:var(--ko-bg)}
+.conn{padding-left:1.2em;margin:10px 0 0}
+.conn li{margin-bottom:6px;color:var(--muted)}
+.conn li.f{color:var(--ink)}
+.hintbtn{border:0;background:none;padding:6px 0;color:var(--accent);min-height:36px;margin-top:6px}
+.choices{display:grid;gap:10px;margin-top:12px}
+.opt{border-color:var(--line);text-align:left;justify-content:flex-start;border-radius:16px;font-weight:600}
+.opt.good{background:var(--ok-bg);border-color:var(--ok)}
+.opt.bad{background:var(--ko-bg);border-color:var(--ko)}
+@media(max-width:600px){.tools{top:120px}}
+</style>
+<div class="wrap" id="lab"></div>
+
+<style>
+.bd{border-top:1px solid var(--line);padding:20px 0}
+.letters{display:flex;flex-wrap:wrap;align-items:center;font-family:Fraunces,serif;font-size:clamp(30px,6vw,44px);font-weight:600;margin-bottom:12px}
+.cut{width:22px;height:52px;min-height:0;padding:0;border:0;border-radius:8px;background:none;position:relative}
+.cut::after{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:2px;background:var(--line);transform:translateX(-50%)}
+.cut:hover::after{background:var(--muted)}
+.cut.on::after{width:4px;background:var(--strat-ink)}
+.parts{max-width:460px;margin-top:10px}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.tbl td{padding:8px 14px;border-bottom:1px solid var(--line)}
+.tbl tr:last-child td{border-bottom:0}
+.annot{display:grid;gap:18px;margin:16px 0}
+.arow{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px;align-items:stretch}
+.apar{background:var(--bg);border-radius:18px;padding:16px 20px;margin:0;font-size:17px;line-height:1.75}
+.anote{display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px;align-items:stretch}
+.brace{width:28px;height:100%;stroke:var(--strat-ink);stroke-width:2.2;fill:none;vector-effect:non-scaling-stroke}
+.anote label{display:flex;flex-direction:column;gap:4px;justify-content:center}
+.anote .model{grid-column:2;background:var(--strat);border-radius:14px;padding:10px 14px;font-size:15px}
+.anote .model p{margin:.2em 0 .5em}
+.self{display:flex;gap:6px;flex-wrap:wrap}
+.selfb{border:1px solid var(--strat-ink);min-height:32px;cursor:pointer;background:var(--paper)}
+.selfb.on{background:var(--strat-ink);color:var(--strat)}
+@media(max-width:760px){.arow{grid-template-columns:minmax(0,1fr)}.brace{display:none}.anote{grid-template-columns:minmax(0,1fr);border-left:4px solid var(--strat-ink);padding-left:12px}.anote .model{grid-column:1}}
+.evid{display:grid;gap:10px;margin:10px 0 14px}
+.ev{border-color:var(--line);text-align:left;justify-content:flex-start;border-radius:16px;font-weight:400;font-style:italic}
+.ev[aria-pressed=true]{background:var(--strat);border-color:var(--strat-ink);font-weight:700}
+.checks{list-style:none;padding:0;display:grid;gap:8px}
+.checks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;background:var(--bg);border-radius:14px;padding:12px 14px}
+.checks input{width:20px;height:20px;min-height:0;margin-top:3px;accent-color:var(--strat-ink);flex:none}
+</style>
+</main>
+
+<script src="site.js"></script>
+<script src="reader.js"></script>
+<script>
+{
+  const {esc, frame, data, deco} = EC;
+  frame('strategies.html');
+  deco(document.getElementById('lhead'), ['strat', 'bulb', 'pen', 'vocab', 'check', 'strat']);
+  const id = (location.hash.slice(1) || 'phones').replace(/[^a-z0-9-]/g, '');
+  data(`lab-${id}.json`).then(lab => {
+    document.title = lab.title + ' — Strategy Lab';
+    document.getElementById('lwrap').innerHTML = `<p class="crumb"><a href="strategies.html">Learning Strategies</a> · Strategy Lab</p>
+      <h1 lang="en">${esc(lab.title)}</h1><p class="sub">${esc(lab.subtitle)}</p>
+      <div class="chips"><span class="chip">Niveau ${esc(lab.level)}</span><span class="chip">Compréhension écrite</span><span class="chip">7 étapes · environ 30 minutes</span></div>`;
+    const root = document.getElementById('lab');
+    if (lab.status === 'a_valider') root.insertAdjacentHTML('beforebegin', `<div class="wrap"><div class="review" style="margin:20px 0 0">${EC.icon('pen')}<span><b>Version de travail.</b> Ce module est en attente de validation par l'enseignante. ${esc(lab.source)}</span></div></div>`);
+    Reader.start(lab, root);
+  }).catch(() => { document.getElementById('lwrap').innerHTML = '<h1>Module introuvable</h1><p><a href="strategies.html">Retour au Strategy Lab</a></p>'; });
+  window.addEventListener('hashchange', () => location.reload());
+}
+</script>
+</body>
+</html>

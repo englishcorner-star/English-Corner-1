@@ -1,0 +1,84 @@
+{
+ "labs": [
+  {
+   "id": "phones",
+   "title": "One week without phones",
+   "what": "Parcours complet de lecture active : anticiper, survoler, surligner, décomposer, annoter, justifier.",
+   "level": "A2+–B1",
+   "skill": "CE",
+   "ready": true,
+   "strategies": [
+    "Skimming",
+    "Spot transparent words",
+    "Spot linking words",
+    "Break the word down",
+    "One paragraph, one main idea",
+    "How do you know?"
+   ],
+   "page": "lab"
+  },
+  {
+   "id": "transparent",
+   "title": "Spot transparent words",
+   "what": "Repérer les mots qui ressemblent au français… et se méfier des faux amis.",
+   "level": "A1–A2",
+   "skill": "CE / CO",
+   "ready": true,
+   "page": "module"
+  },
+  {
+   "id": "breakdown",
+   "title": "Break the word down",
+   "what": "Décomposer un mot inconnu en éléments connus pour deviner son sens.",
+   "level": "A2–B2",
+   "skill": "CE",
+   "ready": true,
+   "page": "module"
+  },
+  {
+   "id": "who",
+   "title": "Who does what?",
+   "what": "Associer chaque acteur à ses actions pour reconstruire une situation.",
+   "level": "A2–B1",
+   "skill": "CE / CO",
+   "ready": true,
+   "page": "module"
+  },
+  {
+   "id": "pronouns",
+   "title": "Follow the pronouns",
+   "what": "Retrouver à qui ou à quoi renvoient they, it, them, which…",
+   "level": "B1",
+   "skill": "CE",
+   "ready": true,
+   "page": "module"
+  },
+  {
+   "id": "linking",
+   "title": "Spot linking words",
+   "what": "Utiliser les connecteurs pour anticiper la suite d'un texte.",
+   "level": "A2–B2",
+   "skill": "CE / CO",
+   "ready": true,
+   "page": "module"
+  },
+  {
+   "id": "facts",
+   "title": "Facts or opinions?",
+   "what": "Distinguer ce qui est affirmé de ce qui est pensé.",
+   "level": "B1–B2",
+   "skill": "CE / CO",
+   "ready": true,
+   "page": "module"
+  },
+  {
+   "id": "notes",
+   "title": "Take effective notes",
+   "what": "Prendre des notes rapides avec des mots-clés et des symboles pendant une écoute.",
+   "level": "A2–B2",
+   "skill": "CO",
+   "ready": true,
+   "page": "module"
+  }
+ ]
+}

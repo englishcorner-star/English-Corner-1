@@ -1,0 +1,124 @@
+{
+  "id": "opinion",
+  "title": "Donner et justifier son opinion",
+  "rubric": "toolbox",
+  "group": "Fonctions langagières",
+  "level": "A2–B1",
+  "status": "a_valider",
+  "goal": "Dire ce que tu penses, réagir à l'avis des autres et défendre ton point de vue avec des arguments et des exemples — à l'oral comme à l'écrit.",
+  "learn": [
+    "Introduire ton opinion avec des expressions variées.",
+    "Exprimer ton accord et ton désaccord sans erreur (agree est un verbe !).",
+    "Justifier avec une raison et un exemple.",
+    "Développer une idée : Idea → Explanation → Example → Consequence."
+  ],
+  "observe": {
+    "intro": "Lors d'un débat en classe sur la question « Should phones be banned at school? », deux élèves prennent la parole :",
+    "text": [
+      "Emma: In my opinion, phones should be banned during lessons, because students can't concentrate.",
+      "For example, I often see classmates checking their notifications instead of listening.",
+      "Leo: I see your point, but I disagree. I think phones can be useful tools.",
+      "We use them to look up words or take pictures of the board, so banning them completely would be a mistake."
+    ],
+    "question": "Repère les expressions qui servent à donner son avis, à réagir à celui de l'autre, à justifier et à illustrer.",
+    "answer": "Donner son avis : In my opinion, I think. Réagir : I see your point, but I disagree. Justifier : because, so. Illustrer : For example. Remarque qu'Emma ne se contente pas de son avis : elle donne une raison (because…) puis un exemple concret."
+  },
+  "when": {
+    "title": "Les expressions selon ce que tu veux faire",
+    "intro": "Varie les expressions : un débat où chacun dit « I think » à chaque phrase devient vite monotone.",
+    "rows": [
+      {"situation": "Donner son avis", "example": "In my opinion / To my mind / Personally, I think / I'm convinced that…", "why": "Pour annoncer que c'est ton point de vue."},
+      {"situation": "Être d'accord", "example": "I agree with you. / That's true. / You're right. / Exactly!", "why": "Agree est un verbe : I agree, jamais I am agree."},
+      {"situation": "Ne pas être d'accord (poliment)", "example": "I see your point, but… / I'm not sure about that. / I disagree.", "why": "On reconnaît l'avis de l'autre avant de le contester."},
+      {"situation": "Justifier et illustrer", "example": "because / that's why / for example / for instance / such as", "why": "Un avis sans raison ni exemple ne convainc personne."},
+      {"situation": "Nuancer", "example": "It depends on… / To some extent… / On the one hand… on the other hand…", "why": "Montrer que tu vois la complexité du sujet."}
+    ]
+  },
+  "build": {
+    "title": "Développer une idée",
+    "rule": "IDEA → EXPLANATION → EXAMPLE → CONSEQUENCE. Une idée bien développée tient en trois ou quatre phrases.",
+    "rows": [
+      {"form": "Idea", "pattern": "Ton idée principale", "example": "Social media can be harmful for teenagers."},
+      {"form": "Explanation", "pattern": "Pourquoi ? (Indeed, because…)", "example": "Indeed, young people often compare themselves to others."},
+      {"form": "Example", "pattern": "Un cas concret (For example, for instance…)", "example": "For instance, many influencers post edited pictures."},
+      {"form": "Consequence", "pattern": "Et alors ? (As a result, so, that's why…)", "example": "As a result, some teenagers lose confidence in themselves."}
+    ],
+    "notes": [
+      "Should + base verbale pour proposer une solution : Schools should teach media literacy.",
+      "Think that / believe that : that est facultatif à l'oral (I think it's unfair).",
+      "Pour conclure : To sum up / All in all / That's why I believe…"
+    ]
+  },
+  "compare": {
+    "title": "Les faux pas fréquents",
+    "intro": "Ces expressions viennent du français et ne fonctionnent pas en anglais.",
+    "cols": [
+      {"label": "Calques du français", "idea": "À éviter", "markers": ["I am agree", "According to me (très rare)", "In my point of view", "It's depend"]},
+      {"label": "Formes naturelles", "idea": "À utiliser", "markers": ["I agree", "In my opinion / To me", "From my point of view", "It depends"]}
+    ],
+    "trap": "Le piège le plus fréquent : I am agree. Agree est déjà un verbe (« être d'accord ») : on dit I agree / I don't agree, sans am.",
+    "variant": "À l'oral, beaucoup d'expressions courtes suffisent pour réagir : Fair point. / Not really. / Absolutely. / I'm not convinced."
+  },
+  "mistakes": [
+    {"wrong": "I am agree with Emma.", "right": "I agree with Emma.", "rule": "Agree est un verbe : pas de am."},
+    {"wrong": "I am not agree.", "right": "I don't agree. / I disagree.", "rule": "Négation d'un verbe avec don't, ou le verbe disagree."},
+    {"wrong": "In my point of view, it's unfair.", "right": "From my point of view, it's unfair.", "rule": "On dit from my point of view (ou in my view)."},
+    {"wrong": "It's depend on the situation.", "right": "It depends on the situation.", "rule": "Depend est un verbe : it depends on."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Choisis l'expression correcte", "type": "mcq",
+      "items": [
+        {"q": "I ___ with you: homework should be shorter.", "options": ["am agree", "agree"], "answer": 1, "hints": ["Agree est-il un adjectif ou un verbe ?"], "why": "Agree est un verbe : I agree."},
+        {"q": "___, phones are useful in class.", "options": ["In my opinion", "In my point of view"], "answer": 0, "hints": ["L'une des deux est un calque du français."], "why": "In my opinion est correct ; on dirait from my point of view."},
+        {"q": "Uniforms are a good idea. ___, they reduce inequalities.", "options": ["Indeed", "However"], "answer": 0, "hints": ["La deuxième phrase confirme-t-elle ou contredit-elle la première ?"], "why": "La 2e phrase explique et renforce : indeed."},
+        {"q": "I see your point, ___ I'm not convinced.", "options": ["but", "because"], "answer": 0, "hints": ["On reconnaît l'avis… puis on s'y oppose."], "why": "Opposition : but."},
+        {"q": "Schools ___ start later in the morning.", "options": ["should", "should to"], "answer": 0, "hints": ["Should est un modal."], "why": "Should + base verbale, sans to."}
+      ]
+    },
+    {
+      "step": "Apply", "title": "Complète le développement de l'idée", "type": "gap",
+      "intro": "Complète avec l'expression attendue (indiquée entre parenthèses).",
+      "items": [
+        {"before": "", "verb": "donner son avis", "after": ", video games can teach useful skills.", "answers": ["In my opinion", "Personally", "To my mind", "I think", "I believe", "To me", "In my view", "From my point of view"], "hints": ["Une expression pour introduire ton avis."], "why": "Plusieurs expressions sont possibles : In my opinion, Personally, To my mind…"},
+        {"before": "They improve teamwork", "verb": "cause", "after": "players have to communicate.", "answers": ["because", "since", "as"], "hints": ["Quel mot introduit une cause ?"], "why": "Cause : because (ou since, as)."},
+        {"before": "", "verb": "exemple", "after": ", in online games, teams share strategies in real time.", "answers": ["For example", "For instance"], "hints": ["On illustre avec un cas concret."], "why": "Illustration : For example / For instance."},
+        {"before": "", "verb": "conséquence", "after": ", some players become more confident when they speak.", "answers": ["As a result", "So", "Consequently", "Therefore", "That's why"], "hints": ["Et alors, quel résultat ?"], "why": "Conséquence : As a result (ou So, Therefore, Consequently)."},
+        {"before": "Lucas: I", "verb": "désaccord", "after": "with you, games are just a waste of time.", "answers": ["disagree", "don't agree", "do not agree"], "hints": ["Le contraire de I agree."], "why": "I disagree / I don't agree (jamais I am not agree)."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["I", "am agree", "with your idea."], "error": 1, "fix": "I agree with your idea.", "hints": ["Agree…"], "why": "Agree est un verbe : I agree."},
+        {"tokens": ["It's depend", "on the teacher."], "error": 0, "fix": "It depends on the teacher.", "hints": ["Depend est un verbe."], "why": "It depends on."},
+        {"tokens": ["In my point of view,", "uniforms", "are useless."], "error": 0, "fix": "From my point of view, uniforms are useless.", "hints": ["Quelle préposition avec point of view ?"], "why": "From my point of view."},
+        {"tokens": ["We", "should to ban", "plastic bottles."], "error": 1, "fix": "We should ban plastic bottles.", "hints": ["Après should…"], "why": "Should + base verbale, sans to."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi d'argumenter", "type": "write",
+      "task": "Choisis un sujet : « Should homework be banned? », « Is social media good for teenagers? » ou « Should school start at 10 a.m.? ». Écris un paragraphe argumenté (70 à 100 mots) en développant une idée principale.",
+      "min": 70, "max": 100,
+      "criteria": [
+        "J'ai annoncé clairement mon opinion.",
+        "J'ai développé mon idée : explication, exemple, conséquence.",
+        "J'ai reconnu un argument opposé (I see your point, but… / Some people think… However,…).",
+        "J'ai conclu avec une expression de conclusion."
+      ],
+      "toolbox": ["In my opinion,…", "Indeed,…", "For instance,…", "As a result,…", "Some people think…, but…", "That's why I believe…"],
+      "model": "In my opinion, school should start at 10 a.m. Indeed, teenagers need more sleep than adults, and their body clock makes it hard to fall asleep early. For instance, many of my classmates are exhausted during the first lesson and can't focus. As a result, they learn less and feel stressed. Some people think it would only make the day longer. However, studies suggest that rested students work faster. That's why I believe a later start would benefit everyone."
+    }
+  ],
+  "checklist": [
+    "J'utilise des expressions variées pour donner mon avis.",
+    "Je dis I agree / I disagree sans am.",
+    "Je justifie avec une raison et un exemple.",
+    "Je sais développer une idée en quatre temps."
+  ],
+  "related": [
+    {"id": "opposition-concession", "title": "Nuancer : however, whereas, although, despite"},
+    {"id": "modaux", "title": "Les modaux"}
+  ]
+}

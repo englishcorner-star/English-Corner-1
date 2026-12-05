@@ -1,0 +1,122 @@
+{
+  "id": "preterit",
+  "title": "Le prétérit : raconter au passé",
+  "rubric": "toolbox",
+  "group": "Temps et aspects",
+  "level": "A2",
+  "status": "a_valider",
+  "goal": "Raconter une histoire, une légende ou un souvenir : des actions passées, terminées et situées dans le temps.",
+  "learn": [
+    "Former le prétérit des verbes réguliers et des principaux verbes irréguliers.",
+    "Faire une négation et une question avec did.",
+    "Prononcer correctement la terminaison -ED.",
+    "Enchaîner les étapes d'un récit avec des connecteurs de temps."
+  ],
+  "observe": {
+    "intro": "Voici le début d'une légende écossaise, racontée par un guide à des touristes au bord d'un loch :",
+    "text": [
+      "A long time ago, a young fisherman lived near this loch.",
+      "One evening, he saw a beautiful black horse by the water.",
+      "He climbed onto its back, but the horse suddenly jumped into the loch.",
+      "The fisherman didn't come back, and people say the horse was a kelpie."
+    ],
+    "question": "Relève les verbes. Comment sont-ils formés ? Repère deux verbes qui ne se terminent pas par -ed.",
+    "answer": "Verbes réguliers en -ed : lived, climbed, jumped. Verbes irréguliers : saw (see), was (be), say est au présent car c'est encore vrai aujourd'hui. La négation se fait avec didn't + base verbale : didn't come."
+  },
+  "when": {
+    "title": "Quand utiliser le prétérit ?",
+    "intro": "Le prétérit coupe l'action du présent : elle est terminée, et on sait (ou on imagine) quand elle a eu lieu.",
+    "rows": [
+      {"situation": "Une action terminée à un moment précis", "example": "The festival started in 1988.", "why": "On donne la date : l'action est finie."},
+      {"situation": "Une suite d'actions dans un récit", "example": "She opened the door, looked around and left.", "why": "On raconte, étape par étape."},
+      {"situation": "Une habitude passée, terminée", "example": "When I was a child, I walked to school.", "why": "Cette habitude n'existe plus aujourd'hui."},
+      {"situation": "Une question sur un moment passé", "example": "When did you arrive?", "why": "When interroge sur un moment précis : prétérit."}
+    ]
+  },
+  "build": {
+    "title": "Comment le construire ?",
+    "rule": "Verbe régulier : base + -ED. Verbe irrégulier : 2e colonne de la liste. Négation et question : DID + base verbale.",
+    "rows": [
+      {"form": "Affirmative", "pattern": "Sujet + V-ED (ou 2e colonne)", "example": "They visited the castle. / We went to Glasgow."},
+      {"form": "Négative", "pattern": "Sujet + didn't + base verbale", "example": "He didn't believe the story."},
+      {"form": "Interrogative", "pattern": "(Mot interrogatif) + did + sujet + base verbale ?", "example": "Where did the monster appear?"},
+      {"form": "Avec BE", "pattern": "was (I, he, she, it) / were (you, we, they)", "example": "The legends were very popular."}
+    ],
+    "notes": [
+      "Orthographe : stop → stopped (consonne doublée), study → studied, live → lived.",
+      "Prononciation de -ED : [t] après un son sourd (walked, stopped), [d] après un son sonore (lived, played), [ɪd] après t ou d (visited, decided).",
+      "Le prétérit est le même à toutes les personnes, sauf pour BE (was / were)."
+    ]
+  },
+  "compare": {
+    "title": "Les mots qui annoncent le prétérit",
+    "intro": "Pour raconter, le prétérit s'accompagne souvent de repères de temps et de connecteurs chronologiques.",
+    "cols": [
+      {"label": "Repères dans le passé", "idea": "Situer l'action", "markers": ["yesterday", "last night", "last year", "two days ago", "in 1890", "when I was young", "once upon a time"]},
+      {"label": "Connecteurs du récit", "idea": "Enchaîner les étapes", "markers": ["first", "then", "after that", "suddenly", "finally", "in the end", "meanwhile"]}
+    ],
+    "trap": "Après did ou didn't, le verbe ne prend jamais -ed : did you visited → did you visit. Le passé est déjà porté par did.",
+    "variant": "Quelques verbes ont deux formes acceptées : learned / learnt, dreamed / dreamt. La forme en -ed est plus fréquente en anglais américain."
+  },
+  "mistakes": [
+    {"wrong": "Did she found the key?", "right": "Did she find the key?", "rule": "Après did, base verbale : find."},
+    {"wrong": "We goed to Edinburgh.", "right": "We went to Edinburgh.", "rule": "Go est irrégulier : go – went – gone."},
+    {"wrong": "They was scared.", "right": "They were scared.", "rule": "Were avec you, we, they ; was avec I, he, she, it."},
+    {"wrong": "I didn't saw the ghost.", "right": "I didn't see the ghost.", "rule": "Didn't + base verbale : see."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Choisis la bonne forme", "type": "mcq",
+      "items": [
+        {"q": "Last summer, we ___ the Isle of Skye.", "options": ["visit", "visited"], "answer": 1, "hints": ["Last summer : moment passé et terminé."], "why": "Last summer : prétérit. Visit est régulier → visited."},
+        {"q": "The old man ___ a strange story.", "options": ["telled", "told"], "answer": 1, "hints": ["Tell fait partie des verbes irréguliers."], "why": "Tell est irrégulier : tell – told – told."},
+        {"q": "Where ___ the legend begin?", "options": ["did", "was"], "answer": 0, "hints": ["Begin est un verbe d'action, pas BE."], "why": "Question avec un verbe d'action : did + sujet + base verbale (did the legend begin)."},
+        {"q": "The villagers ___ afraid of the creature.", "options": ["was", "were"], "answer": 1, "hints": ["The villagers = they."], "why": "Sujet pluriel : were."},
+        {"q": "He ___ the monster, so nobody believed him.", "options": ["didn't photograph", "didn't photographed"], "answer": 0, "hints": ["Regarde ce qui suit didn't."], "why": "Didn't + base verbale : photograph, sans -ed."}
+      ]
+    },
+    {
+      "step": "Apply", "title": "Conjugue le verbe entre parenthèses", "type": "gap",
+      "items": [
+        {"before": "In 1934, a doctor", "verb": "take", "after": "a famous photo of the loch.", "answers": ["took"], "hints": ["Take est irrégulier.", "take – took – taken"], "why": "Date passée : prétérit. Take → took."},
+        {"before": "The fisherman", "verb": "jump", "after": "into the water.", "answers": ["jumped"], "hints": ["Verbe régulier."], "why": "Jump est régulier : jumped (prononcé [t])."},
+        {"before": "We", "verb": "not / see", "after": "anything strange.", "answers": ["didn't see", "did not see"], "hints": ["Négation au prétérit : didn't + ?"], "why": "Négation : didn't + base verbale (see)."},
+        {"before": "", "verb": "you / enjoy", "after": "the ghost tour last night?", "answers": ["did you enjoy"], "hints": ["Question au prétérit : Did + sujet + base verbale."], "why": "Question au prétérit : Did you enjoy…? (pas de -ed après did)."},
+        {"before": "The castle", "verb": "be", "after": "empty for centuries.", "answers": ["was"], "hints": ["The castle = it."], "why": "BE au prétérit avec it : was."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["Yesterday", "we", "buyed", "a map of Scotland."], "error": 2, "fix": "Yesterday we bought a map of Scotland.", "hints": ["Buy est irrégulier."], "why": "Buy – bought – bought."},
+        {"tokens": ["Did", "you", "heard", "the noise?"], "error": 2, "fix": "Did you hear the noise?", "hints": ["Que se passe-t-il après did ?"], "why": "Après did, base verbale : hear."},
+        {"tokens": ["The tourists", "was", "very excited."], "error": 1, "fix": "The tourists were very excited.", "hints": ["The tourists = they."], "why": "Pluriel : were."},
+        {"tokens": ["She", "didn't", "believed", "the guide."], "error": 2, "fix": "She didn't believe the guide.", "hints": ["Après didn't…"], "why": "Didn't + base verbale : believe."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi de raconter", "type": "write",
+      "task": "Invente une courte légende (60 à 80 mots) sur un lieu que tu connais : un lac, une forêt, un vieux bâtiment de ta ville… Raconte-la au prétérit, étape par étape.",
+      "min": 60, "max": 80,
+      "criteria": [
+        "J'ai situé mon histoire dans le passé (a long time ago, one night, in 1850…).",
+        "J'ai utilisé au moins trois verbes irréguliers au prétérit.",
+        "J'ai utilisé au moins une négation ou une question avec did.",
+        "J'ai enchaîné les étapes avec des connecteurs (first, then, suddenly, in the end)."
+      ],
+      "toolbox": ["A long time ago,…", "One stormy night,…", "Suddenly,…", "Nobody knew…", "In the end,…", "People say that…"],
+      "model": "A long time ago, an old woman lived alone in the forest near my town. One stormy night, a young boy got lost and knocked on her door. She gave him soup and told him a secret: the trees could talk. Suddenly, the wind stopped and he heard whispers everywhere. In the end, he ran home, but he never found her house again. People say that the trees still remember her."
+    }
+  ],
+  "checklist": [
+    "Je forme le prétérit des verbes réguliers et je connais les irréguliers les plus fréquents.",
+    "Je fais une négation et une question avec did + base verbale.",
+    "Je prononce correctement les trois sons de -ED.",
+    "Je sais raconter une histoire en enchaînant les étapes."
+  ],
+  "related": [
+    {"id": "present-perfect", "title": "Present perfect ou prétérit ?"},
+    {"id": "questions", "title": "Poser une question et faire une négation"}
+  ]
+}

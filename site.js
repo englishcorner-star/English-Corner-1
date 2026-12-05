@@ -28,7 +28,7 @@ window.EC = (() => {
     {id:'toolbox',  name:'Language Toolbox',   fr:'Grammaire et syntaxe',             tag:'Understand how English works.',       href:'toolbox.html'},
     {id:'vocab',    name:'Vocabulary',         fr:'Vocabulaire',                      tag:'Find the right words.'},
     {id:'sound',    name:'Sound & Speak',      fr:'Phonologie et prononciation',      tag:'Speak clearly. Speak confidently.'},
-    {id:'strat',    name:'Learning Strategies',fr:'Méthodologie',                     tag:'Learn how to learn.'},
+    {id:'strat',    name:'Learning Strategies',fr:'Méthodologie',                     tag:'Learn how to learn.',                 href:'strategies.html'},
     {id:'practice', name:'Practice Zone',      fr:'Exercices et entraînements',       tag:'Practise. Make mistakes. Improve.'},
     {id:'level',    name:'Level Up',           fr:'Niveaux et attendus',              tag:"Know where you are. Know where you're going."},
     {id:'play',     name:'English Playground', fr:'Jeux et activités interactives',   tag:'Play your way to better English.'},
@@ -38,7 +38,7 @@ window.EC = (() => {
   const LOGO = `<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="11" fill="var(--toolbox)"/><path d="M13 12h9M13 12v16h9M13 20h7" stroke="var(--toolbox-ink)" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30 13a7 7 0 1 0 0 14" stroke="var(--vocab-ink)" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>`;
 
   function header(current) {
-    const links = [['index.html','Accueil'],['toolbox.html','Language Toolbox'],['index.html#rubriques','Toutes les rubriques'],['index.html#archive','Word of the Day — Archive']];
+    const links = [['index.html','Accueil'],['toolbox.html','Language Toolbox'],['strategies.html','Strategy Lab'],['index.html#rubriques','Toutes les rubriques'],['index.html#archive','Word of the Day — Archive']];
     return `<header class="top"><div class="wrap">
       <a class="logo" href="index.html">${LOGO}<span>The English Corner</span></a>
       <nav class="nav" aria-label="Navigation principale">${links.map(([h,t]) => `<a href="${h}"${h===current?' aria-current="page"':''}>${t}</a>`).join('')}</nav>

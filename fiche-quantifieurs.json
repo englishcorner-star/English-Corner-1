@@ -1,0 +1,124 @@
+{
+  "id": "quantifieurs",
+  "title": "Some, any, much, many : les quantifieurs",
+  "rubric": "toolbox",
+  "group": "Syntaxe",
+  "level": "A2",
+  "status": "a_valider",
+  "goal": "Parler de quantités : ce qu'il y a, ce qu'il n'y a pas, beaucoup, peu, trop ou pas assez.",
+  "learn": [
+    "Distinguer les noms dénombrables et indénombrables.",
+    "Utiliser some et any selon le type de phrase.",
+    "Choisir entre much, many et a lot of.",
+    "Exprimer « peu » (few / little) et « trop / assez » (too much, enough)."
+  ],
+  "observe": {
+    "intro": "Une association qui lutte contre les inégalités alimentaires publie ce message sur son site :",
+    "text": [
+      "Many families in our town can't afford fresh food.",
+      "Some children don't eat any vegetables during the week.",
+      "There isn't much fruit in the local shops, and there are very few markets.",
+      "With a little help from volunteers, we can change this!"
+    ],
+    "question": "Observe les noms qui suivent many, few, much et a little. Lesquels peut-on compter ? Pourquoi trouve-t-on some dans une phrase et any dans l'autre ?",
+    "answer": "Families, children, vegetables et markets se comptent (dénombrables) : many, few. Food, fruit et help ne se comptent pas (indénombrables) : much, a little. Some s'utilise dans une phrase affirmative, any dans une phrase négative (don't eat any)."
+  },
+  "when": {
+    "title": "Quel quantifieur choisir ?",
+    "intro": "Deux questions suffisent : le nom se compte-t-il ? La phrase est-elle affirmative, négative ou interrogative ?",
+    "rows": [
+      {"situation": "Une certaine quantité (affirmative)", "example": "We need some eggs and some flour.", "why": "Some, avec dénombrables et indénombrables."},
+      {"situation": "Pas de… / Est-ce qu'il y a… ?", "example": "There aren't any apples. / Is there any milk?", "why": "Any dans les phrases négatives et les questions."},
+      {"situation": "Beaucoup (dénombrable)", "example": "How many students are vegetarian?", "why": "Many, surtout dans les questions et les négations."},
+      {"situation": "Beaucoup (indénombrable)", "example": "I don't drink much coffee.", "why": "Much, surtout dans les questions et les négations."},
+      {"situation": "Beaucoup (dans une phrase affirmative)", "example": "She eats a lot of fruit.", "why": "A lot of, avec les deux types de noms."},
+      {"situation": "Peu / un peu", "example": "There are few shops. / I have a little time.", "why": "Few / a few + dénombrable ; little / a little + indénombrable."}
+    ]
+  },
+  "build": {
+    "title": "Le tableau à retenir",
+    "rule": "Dénombrable : many, few, a few, how many. Indénombrable : much, little, a little, how much. Les deux : some, any, a lot of, enough, no.",
+    "rows": [
+      {"form": "Dénombrables", "pattern": "un / des : a carrot, two carrots", "example": "many apples, a few friends, how many hours?"},
+      {"form": "Indénombrables", "pattern": "pas de pluriel, pas de a", "example": "much water, a little sugar, how much money?"},
+      {"form": "Les deux", "pattern": "some, any, a lot of, enough, no", "example": "some bread, any ideas, a lot of noise, enough chairs"},
+      {"form": "Trop", "pattern": "too much + indénombrable / too many + dénombrable", "example": "too much salt, too many cars"}
+    ],
+    "notes": [
+      "Indénombrables fréquents et piégeux : advice, information, news, homework, furniture, money, bread, hair, luggage.",
+      "Pour compter un indénombrable : a piece of advice, a slice of bread, a bottle of water.",
+      "Some dans une question pour proposer ou demander poliment : Would you like some tea? Can I have some water?"
+    ]
+  },
+  "compare": {
+    "title": "Few ou a few ? Little ou a little ?",
+    "intro": "Le petit a change le ton de la phrase.",
+    "cols": [
+      {"label": "few / little", "idea": "Peu, pas assez (idée négative)", "markers": ["Few people came. (dommage)", "There's little hope."]},
+      {"label": "a few / a little", "idea": "Quelques, un peu (idée positive)", "markers": ["A few people came. (c'est bien)", "There's a little hope."]}
+    ],
+    "trap": "Information, advice, news et homework sont indénombrables en anglais : jamais de -s ni de a. On dit some advice, much homework, a piece of information.",
+    "variant": "Much dans une phrase affirmative paraît formel (There is much debate…). Dans la conversation, on dit plutôt a lot of."
+  },
+  "mistakes": [
+    {"wrong": "I need some informations.", "right": "I need some information.", "rule": "Information est indénombrable : pas de -s."},
+    {"wrong": "There aren't some tomatoes.", "right": "There aren't any tomatoes.", "rule": "Négation : any."},
+    {"wrong": "How much people live here?", "right": "How many people live here?", "rule": "People se compte : how many."},
+    {"wrong": "She gave me an advice.", "right": "She gave me some advice. / a piece of advice.", "rule": "Advice est indénombrable."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Choisis le bon quantifieur", "type": "mcq",
+      "items": [
+        {"q": "Is there ___ sugar in this drink?", "options": ["any", "some"], "answer": 0, "hints": ["Type de phrase ?"], "why": "Question (pour se renseigner) : any."},
+        {"q": "How ___ vegetables do you eat a day?", "options": ["much", "many"], "answer": 1, "hints": ["Vegetables se compte-t-il ?"], "why": "Vegetables est dénombrable : how many."},
+        {"q": "We don't have ___ time before the bus leaves.", "options": ["much", "many"], "answer": 0, "hints": ["Time (le temps) se compte-t-il ?"], "why": "Time (le temps) est indénombrable : much."},
+        {"q": "Can I give you ___ advice?", "options": ["an", "some"], "answer": 1, "hints": ["Advice se compte-t-il en anglais ?"], "why": "Advice est indénombrable : some advice."},
+        {"q": "Only ___ students came, so the class was almost empty.", "options": ["a few", "few"], "answer": 1, "hints": ["L'idée est-elle positive ou négative ?"], "why": "Idée négative (presque vide) : few."}
+      ]
+    },
+    {
+      "step": "Apply", "title": "Complète avec le bon quantifieur", "type": "gap",
+      "items": [
+        {"before": "There are", "verb": "beaucoup, affirmatif", "after": "fast-food restaurants near my school.", "answers": ["a lot of", "lots of", "many"], "hints": ["Phrase affirmative, nom dénombrable."], "why": "A lot of (ou many, plus formel à l'affirmatif)."},
+        {"before": "I'd like", "verb": "un peu de", "after": "milk in my tea, please.", "answers": ["some", "a little"], "hints": ["Milk est indénombrable, demande polie."], "why": "Some (ou a little) avec un indénombrable."},
+        {"before": "There isn't", "verb": "pas de", "after": "bread left.", "answers": ["any"], "hints": ["Phrase négative."], "why": "Négation : any."},
+        {"before": "You eat", "verb": "trop de", "after": "sweets!", "answers": ["too many"], "hints": ["Sweets se compte."], "why": "Dénombrable : too many."},
+        {"before": "How", "verb": "combien (argent)", "after": "money do you spend on snacks?", "answers": ["much"], "hints": ["Money se compte-t-il ?"], "why": "Money est indénombrable : how much."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["We have", "many", "homework", "tonight."], "error": 1, "fix": "We have a lot of homework tonight.", "hints": ["Homework se compte-t-il en anglais ?"], "why": "Homework est indénombrable : a lot of (ou much dans une négation)."},
+        {"tokens": ["There", "aren't", "some", "chairs."], "error": 2, "fix": "There aren't any chairs.", "hints": ["Type de phrase ?"], "why": "Négation : any."},
+        {"tokens": ["Can you give me", "some", "informations?"], "error": 2, "fix": "Can you give me some information?", "hints": ["Information…"], "why": "Information est indénombrable : pas de -s."},
+        {"tokens": ["How much", "people", "came to the party?"], "error": 0, "fix": "How many people came to the party?", "hints": ["People se compte."], "why": "People est dénombrable : how many."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi d'écrire", "type": "write",
+      "task": "Décris en 50 à 70 mots ce que tu manges pendant une semaine type et ce que tu aimerais changer pour manger plus sainement.",
+      "min": 50, "max": 70,
+      "criteria": [
+        "J'ai utilisé some et any correctement.",
+        "J'ai utilisé much ou many dans une question ou une négation.",
+        "J'ai utilisé too much / too many ou not enough.",
+        "J'ai utilisé a few ou a little."
+      ],
+      "toolbox": ["I eat a lot of…", "I don't eat any…", "I drink too much…", "I don't eat enough…", "I should eat a few more…", "a little…"],
+      "model": "During the week, I eat a lot of pasta and some chicken, but I don't eat any fish. I drink too much soda and I don't drink enough water. I don't eat many vegetables either, only a few carrots sometimes. To eat more healthily, I should cook a little more at home, buy some fresh fruit and have fewer snacks after school."
+    }
+  ],
+  "checklist": [
+    "Je sais si un nom est dénombrable ou indénombrable.",
+    "J'utilise some à l'affirmatif et any dans les négations et les questions.",
+    "Je choisis much / many / a lot of correctement.",
+    "Je fais la différence entre few et a few, little et a little."
+  ],
+  "related": [
+    {"id": "questions", "title": "Poser une question et faire une négation"},
+    {"id": "comparatifs", "title": "Comparer : comparatifs et superlatifs"}
+  ]
+}

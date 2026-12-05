@@ -1,0 +1,124 @@
+{
+  "id": "present-simple-be-ing",
+  "title": "Present simple ou BE + ING ?",
+  "rubric": "toolbox",
+  "group": "Temps et aspects",
+  "level": "A1–A2",
+  "status": "a_valider",
+  "goal": "Décrire tes habitudes et ce qui est vrai en général, ou au contraire ce qui est en train de se passer en ce moment.",
+  "learn": [
+    "Parler de tes habitudes et de vérités générales avec le present simple.",
+    "Décrire une action en cours avec BE + ING.",
+    "Ne plus oublier le -s de la 3e personne du singulier.",
+    "Repérer les indices qui orientent vers l'un ou l'autre."
+  ],
+  "observe": {
+    "intro": "Maya vit à New York et envoie une carte postale à sa correspondante française :",
+    "text": [
+      "Hi Chloé! I live in Harlem, a lively neighbourhood in the north of Manhattan.",
+      "Every Sunday, my grandmother sings in a gospel choir.",
+      "Right now, I'm sitting in a café on Lenox Avenue and I'm writing to you.",
+      "Street artists are painting a huge mural across the street!"
+    ],
+    "question": "Quels verbes décrivent une habitude ou une situation stable ? Lesquels décrivent ce qui se passe au moment où Maya écrit ?",
+    "answer": "Habitudes et situations stables (present simple) : live, sings (every Sunday). Actions en cours au moment où elle écrit (BE + ING) : 'm sitting, 'm writing (right now), are painting (elle le voit en écrivant)."
+  },
+  "when": {
+    "title": "Quand utiliser chaque forme ?",
+    "intro": "Pose-toi une seule question : est-ce que je parle de ce qui arrive en général, ou de ce qui est en train d'arriver ?",
+    "rows": [
+      {"situation": "Une habitude, une action répétée", "example": "She goes to the gym twice a week.", "why": "Ça se répète : present simple."},
+      {"situation": "Une vérité générale, un fait permanent", "example": "Water boils at 100 °C.", "why": "C'est toujours vrai : present simple."},
+      {"situation": "Une action en cours au moment où l'on parle", "example": "Listen! The baby is crying.", "why": "Ça se passe maintenant : BE + ING."},
+      {"situation": "Une situation temporaire", "example": "I'm staying with my cousin this week.", "why": "Ce n'est pas mon habitude, c'est provisoire : BE + ING."}
+    ]
+  },
+  "build": {
+    "title": "Comment les construire ?",
+    "rule": "Present simple : base verbale (+ -s avec he, she, it). BE + ING : am / is / are + verbe en -ING.",
+    "rows": [
+      {"form": "Present simple : affirmative", "pattern": "Sujet + verbe (+ -s à la 3e personne)", "example": "I play the guitar. / He plays the guitar."},
+      {"form": "Present simple : négative", "pattern": "Sujet + don't / doesn't + base verbale", "example": "She doesn't like jazz."},
+      {"form": "Present simple : question", "pattern": "Do / Does + sujet + base verbale ?", "example": "Does he live in Harlem?"},
+      {"form": "BE + ING : affirmative", "pattern": "Sujet + am / is / are + V-ING", "example": "They're painting a mural."},
+      {"form": "BE + ING : négative", "pattern": "Sujet + am not / isn't / aren't + V-ING", "example": "I'm not listening."},
+      {"form": "BE + ING : question", "pattern": "Am / Is / Are + sujet + V-ING ?", "example": "Are you coming?"}
+    ],
+    "notes": [
+      "3e personne : go → goes, watch → watches, study → studies (consonne + y → ies).",
+      "Avec does ou doesn't, le verbe perd son -s : She doesn't plays → She doesn't play.",
+      "Certains verbes d'état s'emploient rarement en -ING : like, love, hate, want, know, believe, understand, need."
+    ]
+  },
+  "compare": {
+    "title": "Les indices qui t'orientent",
+    "intro": "Les adverbes et les expressions de temps sont de bons indices.",
+    "cols": [
+      {"label": "Present simple", "idea": "Habitude, fréquence, vérité générale", "markers": ["always", "usually", "often", "sometimes", "never", "every day", "on Mondays", "twice a week"]},
+      {"label": "BE + ING", "idea": "En cours, maintenant, temporaire", "markers": ["now", "right now", "at the moment", "Look!", "Listen!", "this week", "today", "currently"]}
+    ],
+    "trap": "Le français n'a qu'un seul présent : « je mange » peut vouloir dire I eat (en général) ou I'm eating (en ce moment). Demande-toi toujours s'il s'agit d'une habitude ou d'une action en cours.",
+    "variant": "Les adverbes de fréquence se placent avant le verbe (She often sings) mais après BE (She is often late)."
+  },
+  "mistakes": [
+    {"wrong": "He live in New York.", "right": "He lives in New York.", "rule": "He, she, it : n'oublie pas le -s au present simple."},
+    {"wrong": "She doesn't likes rap.", "right": "She doesn't like rap.", "rule": "Après doesn't, le verbe reste à la base verbale : le -s est déjà porté par does."},
+    {"wrong": "I am knowing the answer.", "right": "I know the answer.", "rule": "Know est un verbe d'état : il ne se met pas en -ING."},
+    {"wrong": "Look! It rains.", "right": "Look! It's raining.", "rule": "Look! montre que ça se passe maintenant : BE + ING."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Choisis la bonne forme", "type": "mcq",
+      "items": [
+        {"q": "My brother ___ basketball every Saturday.", "options": ["plays", "is playing"], "answer": 0, "hints": ["Repère l'expression de temps.", "Every Saturday : est-ce une habitude ?"], "why": "Every Saturday exprime une habitude : present simple (plays, avec -s pour my brother)."},
+        {"q": "Be quiet! The teacher ___ .", "options": ["talks", "is talking"], "answer": 1, "hints": ["Be quiet! te dit quelque chose sur le moment.", "L'action est-elle en cours ?"], "why": "Be quiet! montre que l'action se passe maintenant : BE + ING (is talking)."},
+        {"q": "The sun ___ in the east.", "options": ["rises", "is rising"], "answer": 0, "hints": ["Est-ce vrai seulement aujourd'hui ?"], "why": "C'est une vérité générale : present simple (rises)."},
+        {"q": "I ___ the answer to this question.", "options": ["know", "am knowing"], "answer": 0, "hints": ["Know est un verbe un peu particulier…", "Pense aux verbes d'état."], "why": "Know est un verbe d'état : il ne s'emploie pas en -ING. On dit I know."},
+        {"q": "This week, we ___ with our host family in Edinburgh.", "options": ["stay", "are staying"], "answer": 1, "hints": ["This week : situation permanente ou provisoire ?"], "why": "This week : situation temporaire, donc BE + ING (are staying)."}
+      ]
+    },
+    {
+      "step": "Apply", "title": "Conjugue le verbe entre parenthèses", "type": "gap",
+      "items": [
+        {"before": "She", "verb": "work", "after": "in a hospital in Leeds.", "answers": ["works"], "hints": ["C'est son métier, une situation stable.", "She : pense à la 3e personne."], "why": "Situation stable : present simple. She → works."},
+        {"before": "Look! Two street artists", "verb": "paint", "after": "the wall.", "answers": ["are painting", "'re painting"], "hints": ["Look! : l'action se déroule sous tes yeux.", "Sujet pluriel : are + V-ING."], "why": "Look! : action en cours, BE + ING. Sujet pluriel : are painting."},
+        {"before": "My parents", "verb": "not / watch", "after": "TV on weekdays.", "answers": ["don't watch", "do not watch"], "hints": ["On weekdays : habitude.", "Négation au present simple : don't + base verbale."], "why": "Habitude : present simple. Négation avec don't (sujet pluriel) + base verbale."},
+        {"before": "", "verb": "your sister / speak", "after": "Spanish?", "answers": ["does your sister speak"], "hints": ["Question sur une capacité stable.", "Your sister = she : quel auxiliaire ?"], "why": "Question au present simple : Does + your sister + speak (sans -s après does)."},
+        {"before": "Shh! I", "verb": "study", "after": "for my test right now.", "answers": ["am studying", "'m studying"], "hints": ["Right now…", "I + am + V-ING."], "why": "Right now : action en cours. I am studying."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["My cousin", "live", "in Glasgow."], "error": 1, "fix": "My cousin lives in Glasgow.", "hints": ["My cousin = he ou she."], "why": "Troisième personne du singulier : lives."},
+        {"tokens": ["Does", "he", "plays", "the drums?"], "error": 2, "fix": "Does he play the drums?", "hints": ["Regarde le verbe après does."], "why": "Après does, base verbale : play."},
+        {"tokens": ["Listen!", "Someone", "sings", "in the street."], "error": 2, "fix": "Listen! Someone is singing in the street.", "hints": ["Que signale Listen! ?"], "why": "Listen! : action en cours, donc is singing."},
+        {"tokens": ["I", "am wanting", "a new phone."], "error": 1, "fix": "I want a new phone.", "hints": ["Want fait partie d'une famille de verbes particuliers."], "why": "Want est un verbe d'état : pas de forme en -ING."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi d'écrire", "type": "write",
+      "task": "Comme Maya, écris une carte postale (50 à 70 mots) à un ou une correspondant(e) pour décrire ton quartier : ce que les gens y font d'habitude, et ce que tu vois en ce moment depuis ta fenêtre ou ton banc.",
+      "min": 50, "max": 70,
+      "criteria": [
+        "J'ai décrit au moins deux habitudes au present simple (avec usually, often, every…).",
+        "J'ai décrit au moins deux actions en cours avec BE + ING (right now, at the moment…).",
+        "J'ai vérifié le -s de la 3e personne.",
+        "Je n'ai pas mis de verbe d'état en -ING (like, know, want…)."
+      ],
+      "toolbox": ["I live in…", "People usually…", "Every weekend,…", "Right now, I'm…", "At the moment, some kids are…"],
+      "model": "Hi Sam! I live in a small town near Nantes. People usually meet at the market on Saturday mornings, and my dad often buys fresh bread there. Right now, I'm sitting on a bench in the park. Two kids are playing football, an old man is feeding the ducks and it's starting to rain! I really like this place. Write soon!"
+    }
+  ],
+  "checklist": [
+    "Je sais quand utiliser le present simple et quand utiliser BE + ING.",
+    "Je n'oublie plus le -s de la 3e personne.",
+    "Je sais faire une question et une négation avec do / does.",
+    "Je reconnais les verbes d'état qui ne se mettent pas en -ING."
+  ],
+  "related": [
+    {"id": "questions", "title": "Poser une question et faire une négation"},
+    {"id": "preterit", "title": "Le prétérit : raconter au passé"}
+  ]
+}

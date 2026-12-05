@@ -1,0 +1,124 @@
+{
+  "id": "voix-passive",
+  "title": "La voix passive",
+  "rubric": "toolbox",
+  "group": "Structures",
+  "level": "B1",
+  "status": "a_valider",
+  "goal": "Mettre en avant ce qui a été fait plutôt que la personne qui l'a fait — très utile pour parler de films, d'œuvres, d'inventions ou d'événements.",
+  "learn": [
+    "Comprendre ce que la voix passive met en valeur.",
+    "Construire la voix passive à différents temps : BE + participe passé.",
+    "Savoir quand ajouter by et quand l'omettre.",
+    "Repérer la voix passive dans un texte pour éviter les contresens."
+  ],
+  "observe": {
+    "intro": "Voici la présentation d'un biopic sur le site d'un festival de cinéma :",
+    "text": [
+      "This biopic tells the story of a jazz singer from Harlem.",
+      "It was directed by a young British filmmaker and it was shot in only six weeks.",
+      "Most of the songs were recorded live on set.",
+      "The film has been nominated for three awards and will be released in March."
+    ],
+    "question": "Dans les phrases 2 à 4, le sujet fait-il l'action ou la subit-il ? Quel verbe revient à chaque fois ?",
+    "answer": "Le sujet (it = the film, the songs) subit l'action : on ne dit pas qui a filmé ou enregistré, sauf dans by a young British filmmaker. À chaque fois, on trouve BE (was, were, has been, will be) suivi d'un participe passé (directed, shot, recorded, nominated, released)."
+  },
+  "when": {
+    "title": "Quand utiliser la voix passive ?",
+    "intro": "À l'actif, on part de celui qui agit. Au passif, on part de ce qui subit l'action.",
+    "rows": [
+      {"situation": "L'auteur de l'action est inconnu ou sans importance", "example": "The castle was built in the 12th century.", "why": "On ne sait pas qui l'a construit, et ce n'est pas le sujet."},
+      {"situation": "On veut mettre en avant l'objet, l'œuvre, l'invention", "example": "The telephone was invented in 1876.", "why": "Le sujet de la phrase, c'est l'invention."},
+      {"situation": "On parle de règles ou de procédures", "example": "Phones are not allowed in the exam room.", "why": "Ton neutre et impersonnel, fréquent dans les règlements."},
+      {"situation": "On veut garder le même sujet dans un texte", "example": "The singer grew up in Harlem and was discovered at 17.", "why": "Le texte continue à parler de la chanteuse."}
+    ]
+  },
+  "build": {
+    "title": "Comment la construire ?",
+    "rule": "BE (au temps voulu) + participe passé. Pour dire qui fait l'action : by + agent.",
+    "rows": [
+      {"form": "Présent", "pattern": "am / is / are + participe passé", "example": "English is spoken in many countries."},
+      {"form": "Prétérit", "pattern": "was / were + participe passé", "example": "The mural was painted in 2019."},
+      {"form": "Present perfect", "pattern": "has / have been + participe passé", "example": "Two scenes have been cut."},
+      {"form": "Futur", "pattern": "will be + participe passé", "example": "The winner will be announced tonight."},
+      {"form": "Avec un modal", "pattern": "modal + be + participe passé", "example": "Tickets can be booked online."}
+    ],
+    "notes": [
+      "Pour passer de l'actif au passif : le complément devient sujet, BE prend le temps du verbe actif.",
+      "By + agent n'est utile que si l'information compte : The film was directed by Spike Lee (oui) / My bike was stolen by someone (inutile).",
+      "On ne dit pas qui a fait l'action ? En français, on traduit souvent par « on » : The film was shot in Glasgow = On a tourné le film à Glasgow."
+    ]
+  },
+  "compare": {
+    "title": "Actif ou passif ?",
+    "intro": "Les deux phrases donnent la même information, mais pas avec le même point de départ.",
+    "cols": [
+      {"label": "Voix active", "idea": "On part de celui qui agit", "markers": ["A famous director made the film.", "People speak English here.", "Someone stole my bike."]},
+      {"label": "Voix passive", "idea": "On part de ce qui subit", "markers": ["The film was made by a famous director.", "English is spoken here.", "My bike was stolen."]}
+    ],
+    "trap": "Le temps de la phrase se lit sur BE, pas sur le participe passé : The film is shown = on le montre (présent) ; The film was shown = on l'a montré (passé). Ne te fie pas au -ed pour savoir si c'est du passé.",
+    "variant": "À l'oral, on entend aussi get + participe passé pour un événement soudain : He got arrested, They got married. C'est plus familier."
+  },
+  "mistakes": [
+    {"wrong": "The film directed by a woman.", "right": "The film was directed by a woman.", "rule": "Sans BE, ce n'est pas une phrase passive complète."},
+    {"wrong": "The songs was recorded in London.", "right": "The songs were recorded in London.", "rule": "BE s'accorde avec le sujet : the songs → were."},
+    {"wrong": "The book was wrote in 1897.", "right": "The book was written in 1897.", "rule": "Il faut le participe passé (3e colonne) : write – wrote – written."},
+    {"wrong": "It was built by someone in 1890.", "right": "It was built in 1890.", "rule": "By someone n'apporte rien : on l'enlève."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Actif ou passif ?", "type": "mcq",
+      "items": [
+        {"q": "The movie ___ in Belfast last year.", "options": ["filmed", "was filmed"], "answer": 1, "hints": ["Le film filme-t-il lui-même ?"], "why": "Le film subit l'action : passif au prétérit (was filmed)."},
+        {"q": "Millions of people ___ this series every week.", "options": ["watch", "are watched"], "answer": 0, "hints": ["Qui fait l'action ici ?"], "why": "Les gens font l'action de regarder : voix active (watch)."},
+        {"q": "The results ___ next Monday.", "options": ["will publish", "will be published"], "answer": 1, "hints": ["Les résultats ne publient rien eux-mêmes."], "why": "Les résultats subissent l'action : passif futur (will be published)."},
+        {"q": "Three new characters ___ to the story since the first season.", "options": ["have been added", "have added"], "answer": 0, "hints": ["Des personnages ajoutent-ils quelque chose ?"], "why": "Les personnages subissent l'action, et since appelle le present perfect : have been added."},
+        {"q": "This song ___ by a 15-year-old girl.", "options": ["was written", "was wrote"], "answer": 0, "hints": ["Après BE, il faut un participe passé."], "why": "Write – wrote – written : au passif, on utilise le participe passé (written)."}
+      ]
+    },
+    {
+      "step": "Manipulate", "title": "Mets à la voix passive", "type": "gap",
+      "intro": "Réécris le verbe au passif, au même temps que la phrase d'origine (indiquée entre parenthèses).",
+      "items": [
+        {"before": "(They opened the museum in 2008.) → The museum", "verb": "open", "after": "in 2008.", "answers": ["was opened"], "hints": ["Le verbe actif est au prétérit.", "Sujet singulier : was + participe passé."], "why": "Prétérit → was + participe passé : was opened."},
+        {"before": "(People speak Gaelic in some parts of Scotland.) → Gaelic", "verb": "speak", "after": "in some parts of Scotland.", "answers": ["is spoken"], "hints": ["Le verbe actif est au présent.", "Speak – spoke – spoken."], "why": "Présent → is + participe passé : is spoken."},
+        {"before": "(They will show the documentary on TV.) → The documentary", "verb": "show", "after": "on TV.", "answers": ["will be shown", "will be showed"], "hints": ["Futur : will be + participe passé."], "why": "Futur → will be shown (showed est aussi accepté)."},
+        {"before": "(Someone has stolen my phone!) → My phone", "verb": "steal", "after": "!", "answers": ["has been stolen", "'s been stolen"], "hints": ["Present perfect : has been + participe passé.", "Steal – stole – stolen."], "why": "Present perfect → has been stolen. Pas besoin de by someone."},
+        {"before": "(You can download the app for free.) → The app", "verb": "download", "after": "for free.", "answers": ["can be downloaded"], "hints": ["Avec un modal : modal + be + participe passé."], "why": "Modal + be + participe passé : can be downloaded."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["The bridge", "built", "in 1890."], "error": 1, "fix": "The bridge was built in 1890.", "hints": ["Il manque un élément indispensable au passif."], "why": "Le passif a besoin de BE : was built."},
+        {"tokens": ["The paintings", "was", "stolen", "last night."], "error": 1, "fix": "The paintings were stolen last night.", "hints": ["Regarde l'accord avec le sujet."], "why": "Sujet pluriel : were."},
+        {"tokens": ["Dracula", "was", "wrote", "by Bram Stoker."], "error": 2, "fix": "Dracula was written by Bram Stoker.", "hints": ["Après BE, quelle colonne du verbe ?"], "why": "Participe passé de write : written."},
+        {"tokens": ["The concert", "will be", "cancel", "because of the storm."], "error": 2, "fix": "The concert will be cancelled because of the storm.", "hints": ["Après will be…"], "why": "Will be + participe passé : cancelled (canceled en américain)."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi d'écrire", "type": "write",
+      "task": "Présente en 50 à 70 mots un film, une série ou un jeu vidéo que tu aimes, comme sur le site d'un festival : où et quand il a été créé, par qui, et comment il a été reçu.",
+      "min": 50, "max": 70,
+      "criteria": [
+        "J'ai utilisé au moins trois verbes à la voix passive.",
+        "J'ai utilisé au moins deux temps différents au passif (présent, prétérit, present perfect…).",
+        "J'ai utilisé by seulement quand l'agent est important.",
+        "J'ai vérifié les participes passés irréguliers."
+      ],
+      "toolbox": ["It was directed by…", "It was filmed in…", "It was inspired by…", "It has been translated into…", "It is considered…"],
+      "model": "My favourite series is about a group of teenagers in Belfast. It was created by an Irish writer and it was filmed in her own neighbourhood. The actors were chosen among local students. Since its release, it has been translated into twenty languages, and it is considered one of the funniest series of the decade. A new season will be released next year."
+    }
+  ],
+  "checklist": [
+    "Je sais pourquoi on choisit la voix passive.",
+    "Je construis le passif avec BE au bon temps + participe passé.",
+    "Je sais quand garder by et quand l'enlever.",
+    "Je repère la voix passive dans un texte pour savoir qui fait quoi."
+  ],
+  "related": [
+    {"id": "preterit", "title": "Le prétérit : raconter au passé"},
+    {"id": "present-perfect", "title": "Present perfect ou prétérit ?"}
+  ]
+}

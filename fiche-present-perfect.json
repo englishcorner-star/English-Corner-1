@@ -1,0 +1,407 @@
+{
+ "id": "present-perfect",
+ "title": "Present perfect ou prétérit ?",
+ "rubric": "toolbox",
+ "group": "Temps et aspects",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Parler de ce que tu as vécu, de ce qui a changé et de ce qui dure encore — sans confondre avec un événement daté et terminé.",
+ "learn": [
+  "Reconnaître quand une action passée a un lien avec le présent.",
+  "Construire le present perfect à toutes les formes.",
+  "Choisir entre present perfect et prétérit grâce aux marqueurs de temps.",
+  "Éviter les pièges du passé composé français."
+ ],
+ "observe": {
+  "intro": "Léa, élève de Première, passe un trimestre d'échange à Dublin. Elle écrit à sa classe :",
+  "text": [
+   "Hi everyone! I've been in Dublin for three weeks now.",
+   "I arrived on 2 September and my host family picked me up at the airport.",
+   "I've already made two friends, and last Saturday we visited Howth together.",
+   "I've never eaten so many potatoes in my life!"
+  ],
+  "question": "Repère les verbes. Lesquels parlent d'un moment précis et terminé ? Lesquels ont un lien avec aujourd'hui ?",
+  "answer": "Moments précis et terminés (prétérit) : arrived (on 2 September), picked up, visited (last Saturday). Lien avec aujourd'hui (present perfect) : 've been (elle y est toujours), 've already made (elle a ces amis maintenant), 've never eaten (son expérience jusqu'à aujourd'hui)."
+ },
+ "when": {
+  "intro": "En anglais, on choisit le temps selon ce qui compte : le moment de l'action, ou son lien avec maintenant.",
+  "rows": [
+   {
+    "situation": "Une expérience vécue, sans dire quand",
+    "example": "I've visited Ireland twice.",
+    "why": "Ce qui compte, c'est l'expérience, pas la date."
+   },
+   {
+    "situation": "Une situation qui a commencé dans le passé et dure encore",
+    "example": "She has lived in Cork since 2023.",
+    "why": "Elle y habite toujours aujourd'hui."
+   },
+   {
+    "situation": "Une action passée dont le résultat est visible maintenant",
+    "example": "I've lost my phone, I can't call you.",
+    "why": "La conséquence (je ne peux pas t'appeler) est présente."
+   },
+   {
+    "situation": "Un bilan sur une période pas encore terminée",
+    "example": "I've read three books this month.",
+    "why": "Le mois n'est pas fini : le compteur peut encore bouger."
+   }
+  ],
+  "title": "Quand utiliser le present perfect ?"
+ },
+ "build": {
+  "rule": "HAVE / HAS + participe passé (V-ed pour un verbe régulier, 3e colonne pour un verbe irrégulier).",
+  "rows": [
+   {
+    "form": "Affirmative",
+    "pattern": "Sujet + have/has + participe passé",
+    "example": "They have finished. / He's left."
+   },
+   {
+    "form": "Négative",
+    "pattern": "Sujet + haven't/hasn't + participe passé",
+    "example": "I haven't seen it yet."
+   },
+   {
+    "form": "Interrogative",
+    "pattern": "Have/Has + sujet + participe passé ?",
+    "example": "Have you ever been to Scotland?"
+   }
+  ],
+  "notes": [
+   "Has pour he, she, it ; have pour toutes les autres personnes.",
+   "À l'oral, on contracte presque toujours : I've, you've, she's, we've, they've.",
+   "Attention : « she's » peut être she is ou she has. Regarde le verbe qui suit : she's gone = she has gone."
+  ]
+ },
+ "compare": {
+  "title": "Present perfect ou prétérit ?",
+  "intro": "Les marqueurs de temps sont tes meilleurs indices.",
+  "cols": [
+   {
+    "label": "Present perfect",
+    "idea": "Lien entre passé et présent",
+    "markers": [
+     "ever",
+     "never",
+     "already",
+     "yet",
+     "just",
+     "since",
+     "for",
+     "so far",
+     "recently",
+     "this week / this year"
+    ]
+   },
+   {
+    "label": "Prétérit",
+    "idea": "Passé terminé, coupé du présent",
+    "markers": [
+     "yesterday",
+     "last week / last year",
+     "… ago",
+     "in 2019",
+     "when I was a child",
+     "on Monday",
+     "at 8 o'clock"
+    ]
+   }
+  ],
+  "trap": "Le piège des francophones : « J'ai vu ce film hier » se dit avec le passé composé en français, mais avec le prétérit en anglais : I saw this film yesterday. Le passé composé ne se traduit pas automatiquement par le present perfect.",
+  "variant": "En anglais américain, on entend souvent le prétérit avec just, already ou yet (Did you eat yet?). Ce n'est pas une erreur, mais en classe on attend généralement l'usage britannique."
+ },
+ "mistakes": [
+  {
+   "wrong": "I have seen him yesterday.",
+   "right": "I saw him yesterday.",
+   "rule": "Yesterday donne un moment précis et terminé : prétérit."
+  },
+  {
+   "wrong": "I live here since 2020.",
+   "right": "I have lived here since 2020.",
+   "rule": "Le français utilise le présent (« j'habite ici depuis »), l'anglais le present perfect."
+  },
+  {
+   "wrong": "We have known each other since three years.",
+   "right": "We have known each other for three years.",
+   "rule": "For + durée (three years) ; since + point de départ (2022, September, last summer)."
+  },
+  {
+   "wrong": "Did you ever went to London?",
+   "right": "Have you ever been to London?",
+   "rule": "Ever (« déjà, au cours de ta vie ») annonce une expérience. Et après did, le verbe reste à la base verbale."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis le bon temps",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "We ___ to Edinburgh last summer.",
+     "options": [
+      "went",
+      "have been"
+     ],
+     "answer": 0,
+     "hints": [
+      "Cherche un marqueur de temps dans la phrase.",
+      "Last summer : est-ce une période terminée ?"
+     ],
+     "why": "Last summer est une période passée et terminée : on utilise le prétérit (went)."
+    },
+    {
+     "q": "___ you ever ___ sushi?",
+     "options": [
+      "Did … eat",
+      "Have … eaten"
+     ],
+     "answer": 1,
+     "hints": [
+      "Que veut dire ever ici ?",
+      "On demande si la personne a vécu cette expérience au cours de sa vie, sans date."
+     ],
+     "why": "Ever interroge sur une expérience, sans moment précis : present perfect (Have you ever eaten…?). L'anglais américain accepte aussi Did you ever eat…?"
+    },
+    {
+     "q": "She ___ in Dublin since September.",
+     "options": [
+      "lived",
+      "has lived"
+     ],
+     "answer": 1,
+     "hints": [
+      "Since indique un point de départ…",
+      "… est-ce qu'elle y habite encore aujourd'hui ?"
+     ],
+     "why": "Since + point de départ, et la situation dure encore : present perfect (has lived)."
+    },
+    {
+     "q": "Mary Shelley ___ Frankenstein in 1818.",
+     "options": [
+      "wrote",
+      "has written"
+     ],
+     "answer": 0,
+     "hints": [
+      "Regarde la date.",
+      "L'action est-elle terminée et datée ?"
+     ],
+     "why": "Un fait daté (1818) et terminé : prétérit (wrote)."
+    },
+    {
+     "q": "I ___ three chapters so far this week.",
+     "options": [
+      "read",
+      "have read"
+     ],
+     "answer": 1,
+     "hints": [
+      "So far signifie « jusqu'à maintenant ».",
+      "La semaine est-elle terminée ?"
+     ],
+     "why": "So far et this week : bilan sur une période pas encore finie, donc present perfect (have read)."
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Conjugue le verbe entre parenthèses",
+   "type": "gap",
+   "items": [
+    {
+     "before": "Tom",
+     "verb": "finish",
+     "after": "his homework yesterday at 8.",
+     "answers": [
+      "finished"
+     ],
+     "hints": [
+      "Repère le marqueur de temps.",
+      "Yesterday at 8 : moment précis et terminé."
+     ],
+     "why": "Yesterday at 8 : prétérit. Finish est régulier, donc finished."
+    },
+    {
+     "before": "I",
+     "verb": "never / visit",
+     "after": "London.",
+     "answers": [
+      "have never visited",
+      "'ve never visited",
+      "’ve never visited"
+     ],
+     "hints": [
+      "Never parle de toute ta vie jusqu'à maintenant.",
+      "Never se place entre have et le participe passé."
+     ],
+     "why": "Never = jamais jusqu'à aujourd'hui : present perfect. Ordre : have + never + visited."
+    },
+    {
+     "before": "My brother",
+     "verb": "work",
+     "after": "at the cinema for two years, and he still works there.",
+     "answers": [
+      "has worked",
+      "'s worked",
+      "’s worked",
+      "has been working",
+      "'s been working",
+      "’s been working"
+     ],
+     "hints": [
+      "Lis la fin de la phrase : he still works there.",
+      "For + durée, et ça dure encore."
+     ],
+     "why": "For two years et he still works there : la situation dure encore, donc present perfect (has worked, ou has been working pour insister sur la durée)."
+    },
+    {
+     "before": "When",
+     "verb": "you / arrive",
+     "after": "in Ireland?",
+     "answers": [
+      "did you arrive"
+     ],
+     "hints": [
+      "When demande un moment précis.",
+      "Question au prétérit : did + sujet + base verbale."
+     ],
+     "why": "When interroge sur un moment précis : prétérit. Question : did + you + arrive (sans -ed après did)."
+    },
+    {
+     "before": "They",
+     "verb": "not / see",
+     "after": "the new episode yet.",
+     "answers": [
+      "haven't seen",
+      "have not seen",
+      "haven’t seen"
+     ],
+     "hints": [
+      "Yet en fin de phrase négative = « pas encore ».",
+      "Négation : haven't + participe passé."
+     ],
+     "why": "Not … yet : pas encore jusqu'à maintenant, donc present perfect. See est irrégulier : see – saw – seen."
+    },
+    {
+     "before": "Two years ago, she",
+     "verb": "move",
+     "after": "to Scotland.",
+     "answers": [
+      "moved"
+     ],
+     "hints": [
+      "Ago situe l'action dans le passé.",
+      "Ago est toujours suivi du prétérit."
+     ],
+     "why": "Ago = il y a : moment précis et terminé, donc prétérit (moved)."
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "I",
+      "have seen",
+      "this film",
+      "yesterday."
+     ],
+     "error": 1,
+     "fix": "I saw this film yesterday.",
+     "hints": [
+      "Un marqueur de temps est incompatible avec le temps choisi."
+     ],
+     "why": "Yesterday impose le prétérit : saw, et non have seen."
+    },
+    {
+     "tokens": [
+      "I",
+      "live",
+      "here",
+      "since 2020."
+     ],
+     "error": 1,
+     "fix": "I have lived here since 2020.",
+     "hints": [
+      "Pense au piège du français « j'habite ici depuis… »."
+     ],
+     "why": "Avec since et une situation qui dure encore, l'anglais utilise le present perfect : have lived."
+    },
+    {
+     "tokens": [
+      "She",
+      "has visited",
+      "Rome",
+      "in 2019."
+     ],
+     "error": 1,
+     "fix": "She visited Rome in 2019.",
+     "hints": [
+      "L'action est-elle datée ?"
+     ],
+     "why": "In 2019 date l'action : prétérit (visited)."
+    },
+    {
+     "tokens": [
+      "We",
+      "have known",
+      "each other",
+      "since",
+      "three years."
+     ],
+     "error": 3,
+     "fix": "We have known each other for three years.",
+     "hints": [
+      "Le temps est bon. Regarde le petit mot devant la durée."
+     ],
+     "why": "Three years est une durée : for. Since s'utilise avec un point de départ (since 2022)."
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Tu postules pour un échange d'une semaine dans un lycée de Cork, en Irlande. Écris un court message de présentation (60 à 80 mots) en anglais.",
+   "min": 60,
+   "max": 80,
+   "criteria": [
+    "J'ai parlé d'au moins deux expériences avec le present perfect (ever, never, already…).",
+    "J'ai utilisé since ou for pour quelque chose qui dure encore.",
+    "J'ai raconté au moins un souvenir daté au prétérit.",
+    "J'ai relié mes idées avec au moins un connecteur (and, but, because…)."
+   ],
+   "toolbox": [
+    "I've always wanted to…",
+    "I've never been to…",
+    "I've been learning English for…",
+    "Last year, I…",
+    "That's why…"
+   ],
+   "model": "Hi! My name is Inès and I'm 16. I've been learning English for six years, and I've always wanted to visit Ireland. I've never travelled abroad on my own, but I've already taken part in a school trip to London. Last year, I joined the drama club because I love telling stories. I think this exchange would help me speak more fluently and discover Irish culture. I can't wait to meet you!"
+  }
+ ],
+ "checklist": [
+  "Je peux expliquer la différence entre present perfect et prétérit.",
+  "Je peux construire le present perfect à la forme affirmative, négative et interrogative.",
+  "Je repère les marqueurs de temps (since, for, ever, yesterday, ago…).",
+  "Je ne traduis plus automatiquement le passé composé par le present perfect."
+ ],
+ "related": [
+  {
+   "id": "preterit",
+   "title": "Le prétérit : raconter au passé"
+  },
+  {
+   "id": "present-simple-be-ing",
+   "title": "Present simple ou BE + ING ?"
+  }
+ ]
+}

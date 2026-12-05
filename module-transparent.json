@@ -1,0 +1,67 @@
+{
+  "id": "transparent",
+  "title": "Spot transparent words",
+  "fr": "Repérer les mots qui ressemblent au français… sans tomber dans le piège des faux amis.",
+  "level": "A1–A2",
+  "skill": "CE / CO",
+  "duration": "15 minutes",
+  "status": "a_valider",
+  "why": "Une grande partie du vocabulaire anglais vient du latin ou du français. Dans un texte, beaucoup de mots te sont donc déjà presque connus : ce sont les mots transparents. En les repérant d'abord, tu construis rapidement une première idée du sujet, même si tu ne comprends pas tout. Mais attention : certains mots se ressemblent sans avoir le même sens, ce sont les faux amis.",
+  "how": [
+    "Survole le texte et entoure les mots qui ressemblent à des mots français.",
+    "Pense aussi aux mots semi-transparents : government (gouvernement), responsible (responsable), scientific (scientifique).",
+    "Regroupe-les : de quel sujet parlent-ils ?",
+    "Vérifie dans le contexte que le sens a du sens : si ça ne colle pas, c'est peut-être un faux ami."
+  ],
+  "example": {
+    "intro": "Observe comment une élève a repéré les mots transparents dans cette phrase :",
+    "lines": [
+      {"en": "The festival celebrates African American culture and attracts thousands of tourists.", "note": "festival, celebrates, African American, culture, attracts, tourists : six mots transparents. Le sujet apparaît déjà : un festival culturel qui attire du monde."},
+      {"en": "Musicians perform in the streets, and the atmosphere is incredible.", "note": "musicians, perform (performance), atmosphere, incredible : on comprend l'ambiance sans connaître streets."},
+      {"en": "Actually, the event started as a small party in 1969.", "note": "Piège ! Actually ne veut pas dire « actuellement » mais « en fait ». Le contexte aide : in 1969 n'a rien d'« actuel »."}
+    ]
+  },
+  "activities": [
+    {
+      "title": "Surligne les mots transparents",
+      "type": "select",
+      "prompt": "Clique sur tous les mots transparents que tu trouves (au moins 12). Attention, un faux ami s'est glissé dans le texte !",
+      "text": "Every summer, Harlem organizes a famous jazz festival. Local artists and international musicians play in parks, churches and theatres. The concerts are free, so many families attend them. Visitors can also discover murals that represent the history of the neighbourhood. According to the organizers, the festival is important for the community and its identity.",
+      "targets": ["organizes", "famous", "jazz", "festival", "local", "artists", "international", "musicians", "parks", "theatres", "concerts", "families", "visitors", "discover", "murals", "represent", "history", "organizers", "important", "community", "identity"],
+      "traps": {"attend": "Faux ami ! To attend ne veut pas dire « attendre » mais « assister à » (attend a concert = assister à un concert). Attendre se dit to wait."},
+      "min": 12,
+      "otherNote": "la ressemblance avec le français est moins évidente pour ces mots-là.",
+      "explain": "Avec seulement ces mots, tu peux déjà dire de quoi parle le texte : un festival de jazz gratuit à Harlem, avec des concerts, des fresques et une forte identité culturelle."
+    },
+    {
+      "title": "Démasque les faux amis",
+      "type": "match",
+      "prompt": "Ces mots ressemblent au français, mais leur sens est différent. Choisis leur vrai sens.",
+      "choices": ["en fait", "assister à", "raisonnable", "bibliothèque", "finalement", "librairie", "actuellement", "sensible (émotif)"],
+      "items": [
+        {"text": "actually", "answer": 0, "why": "Actually = en fait. « Actuellement » se dit currently."},
+        {"text": "to attend", "answer": 1, "why": "To attend = assister à. « Attendre » se dit to wait."},
+        {"text": "sensible", "answer": 2, "why": "Sensible = raisonnable. « Sensible » (émotif) se dit sensitive."},
+        {"text": "library", "answer": 3, "why": "Library = bibliothèque. « Librairie » se dit bookshop."},
+        {"text": "eventually", "answer": 4, "why": "Eventually = finalement. « Éventuellement » se dit possibly."}
+      ]
+    },
+    {
+      "title": "À toi sur un nouveau texte",
+      "type": "select",
+      "transfer": true,
+      "prompt": "Nouveau document, même stratégie : surligne au moins 10 mots transparents, puis demande-toi de quoi parle le texte.",
+      "text": "Plastic pollution is a serious problem for the oceans. Scientists estimate that millions of tonnes of plastic enter the sea every year. Marine animals confuse plastic with food, and many of them die. Some governments have decided to ban single-use plastic, and young activists organize beach cleaning operations.",
+      "targets": ["plastic", "pollution", "serious", "problem", "oceans", "scientists", "estimate", "millions", "tonnes", "marine", "animals", "confuse", "governments", "decided", "activists", "organize", "operations"],
+      "traps": {},
+      "min": 10,
+      "explain": "Sujet : la pollution plastique des océans, ses conséquences sur les animaux marins et les réactions des gouvernements et des jeunes militants."
+    }
+  ],
+  "takeaway": [
+    "Les mots transparents donnent rapidement le sujet d'un document.",
+    "Pense aussi aux mots semi-transparents (government, responsible, scientific).",
+    "Vérifie toujours le sens dans le contexte : les faux amis existent (actually, attend, sensible, library, eventually).",
+    "À l'oral, les mots transparents se prononcent différemment : écoute l'accent tonique (FEStival, imPORtant)."
+  ]
+}

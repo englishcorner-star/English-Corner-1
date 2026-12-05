@@ -1,0 +1,91 @@
+{
+  "id": "phones",
+  "title": "One week without phones",
+  "subtitle": "Lecture active : toutes les stratégies sur un même texte",
+  "level": "A2+–B1",
+  "status": "a_valider",
+  "skills": ["CE"],
+  "source": "Texte original écrit pour The English Corner (situation inventée).",
+  "doc": {
+    "title": "One week without phones: a school experiment",
+    "type": "Article de presse en ligne",
+    "paragraphs": [
+      "Last spring, a secondary school in Leeds decided to try an unusual experiment. For one week, its 900 students had to leave their phones in a locker at the entrance. The head teacher explained that she wanted to measure the effects on concentration and on communication between students.",
+      "[At first], many teenagers were angry. Some described a strange feeling of restlessness, because they kept reaching for a phone that was not there. However, after two or three days, the atmosphere began to change. Students played cards, talked more during lunch and, [according to] teachers, participated more actively in class.",
+      "The results were actually more positive than expected. Moreover, several students said the experience had created unexpected friendships. Although most of them were happy to get their phones back, two thirds admitted that they would like to repeat the experiment once a term."
+    ]
+  },
+  "steps": {
+    "anticipate": {
+      "prompt": "Lis seulement le titre. Que vas-tu découvrir, d'après toi ? Note deux ou trois idées ou mots que tu t'attends à trouver (en français ou en anglais).",
+      "tip": "Le titre donne le sujet (phones), la durée (one week) et le type de situation (experiment). Ce sont déjà trois indices."
+    },
+    "skim": {
+      "prompt": "Lis le texte rapidement, sans t'arrêter sur les mots inconnus. De quoi parle-t-il surtout ?",
+      "options": [
+        "Un lycée anglais qui interdit les téléphones pendant une semaine pour en observer les effets",
+        "Des adolescents qui achètent de nouveaux téléphones pour la rentrée",
+        "Un professeur qui explique comment utiliser son téléphone en classe"
+      ],
+      "answer": 0,
+      "why": "Le titre (without phones, experiment) et la première phrase de chaque paragraphe suffisent : une école décide d'une expérience, les élèves réagissent, puis on découvre les résultats. Pas besoin de tout comprendre pour saisir le sujet."
+    },
+    "identify": {
+      "transparent": ["secondary", "decided", "unusual", "experiment", "students", "entrance", "explained", "effects", "concentration", "communication", "described", "strange", "atmosphere", "change", "cards", "participated", "actively", "class", "results", "positive", "experience", "created", "admitted", "repeat"],
+      "falseFriends": {"actually": "Faux ami ! Actually ne veut pas dire « actuellement » mais « en fait, en réalité ». Actuellement se dit currently ou nowadays."},
+      "connectors": {
+        "At first": "chronologie — annonce le début de l'histoire",
+        "because": "cause — annonce l'explication de la colère",
+        "However": "opposition — annonce un changement par rapport à ce qui précède",
+        "according to": "source — annonce qui donne l'information",
+        "Moreover": "ajout — annonce un argument supplémentaire",
+        "Although": "concession — annonce une idée qui ne remet pas en cause la suite"
+      },
+      "targetTransparent": 10,
+      "targetConnectors": 4
+    },
+    "breakdown": [
+      {"word": "restlessness", "cuts": [4, 8], "parts": [["rest", "le repos"], ["less", "sans (suffixe)"], ["ness", "forme un nom d'état"]],
+       "options": ["une agitation, une incapacité à rester tranquille", "un moment de repos", "la paresse"], "answer": 0,
+       "context": "Le contexte confirme : les élèves sont en colère et cherchent sans cesse un téléphone absent. « Sans repos » → l'agitation."},
+      {"word": "unexpected", "cuts": [2, 8], "parts": [["un", "préfixe de contraire"], ["expect", "s'attendre à"], ["ed", "participe passé / adjectif"]],
+       "options": ["inattendu", "attendu avec impatience", "expliqué"], "answer": 0,
+       "context": "Unexpected friendships : des amitiés que personne n'attendait, ce qui va avec le ton positif du dernier paragraphe."},
+      {"word": "friendships", "cuts": [6, 10], "parts": [["friend", "ami"], ["ship", "forme un nom abstrait (une relation)"], ["s", "pluriel"]],
+       "options": ["des amitiés", "des bateaux d'amis", "des amis proches"], "answer": 0,
+       "context": "Friend + ship (comme relationship) : la relation d'amitié. Le -s indique qu'il y en a plusieurs."}
+    ],
+    "annotate": {
+      "prompt": "Pour chaque paragraphe, écris dans l'accolade quelques mots-clés ou une courte phrase qui résume l'idée principale. En français ou en anglais, avec tes propres mots : ne recopie pas le texte.",
+      "models": [
+        "Une école de Leeds confisque les téléphones pendant une semaine pour mesurer les effets sur la concentration et la communication.",
+        "D'abord la colère et l'agitation, puis l'ambiance change : les élèves se parlent et participent davantage.",
+        "Bilan positif : de nouvelles amitiés, et deux tiers des élèves veulent recommencer."
+      ],
+      "progression": "Une expérience → des réactions qui évoluent → un bilan positif."
+    },
+    "deduce": {
+      "question": "Selon le texte, l'expérience a-t-elle été un succès ?",
+      "options": ["Oui, plutôt", "Non, plutôt pas"],
+      "answer": 0,
+      "evidencePrompt": "How do you know? Sélectionne les deux passages qui le prouvent le mieux.",
+      "evidence": [
+        {"text": "many teenagers were angry", "ok": false, "why": "C'est vrai, mais seulement au début : ce n'est pas le bilan."},
+        {"text": "The results were actually more positive than expected", "ok": true, "why": "Le mot results et l'adjectif positive donnent directement le bilan."},
+        {"text": "they kept reaching for a phone that was not there", "ok": false, "why": "Ce passage décrit le manque, pas le résultat de l'expérience."},
+        {"text": "two thirds admitted that they would like to repeat the experiment", "ok": true, "why": "Vouloir recommencer est une preuve de succès, et two thirds montre que c'est une majorité."}
+      ]
+    },
+    "reflect": {
+      "strategies": [
+        "Observer le titre avant de lire",
+        "Lire une première fois sans m'arrêter sur les mots inconnus",
+        "Repérer les mots transparents",
+        "Repérer les connecteurs pour suivre la logique",
+        "Décomposer un mot inconnu",
+        "Résumer chaque paragraphe dans une accolade",
+        "Justifier ma réponse avec des preuves du texte"
+      ]
+    }
+  }
+}

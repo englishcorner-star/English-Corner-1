@@ -1,0 +1,73 @@
+{
+  "id": "breakdown",
+  "title": "Break the word down",
+  "fr": "Décomposer un mot inconnu en éléments connus pour deviner son sens.",
+  "level": "A2–B2",
+  "skill": "CE",
+  "duration": "20 minutes",
+  "status": "a_valider",
+  "why": "Beaucoup de mots anglais longs sont fabriqués à partir de mots courts que tu connais déjà, auxquels on ajoute un préfixe (au début) ou un suffixe (à la fin). Avant d'ouvrir le dictionnaire, cherche le mot connu caché à l'intérieur : c'est souvent suffisant pour comprendre.",
+  "how": [
+    "Observe le mot inconnu.",
+    "Cherche un mot que tu connais à l'intérieur (le radical).",
+    "Repère ce qui est ajouté avant (préfixe) ou après (suffixe).",
+    "Assemble le sens des morceaux pour formuler une hypothèse.",
+    "Vérifie que ton hypothèse fonctionne dans la phrase."
+  ],
+  "example": {
+    "intro": "Voici comment on peut raisonner face à trois mots inconnus :",
+    "lines": [
+      {"en": "After the storm, many people were homeless.", "note": "home (maison) + -less (sans) → sans maison → sans-abri. Le contexte (after the storm) confirme."},
+      {"en": "The ending of the film was unbelievable.", "note": "un- (contraire) + believe (croire) + -able (qu'on peut) → qu'on ne peut pas croire → incroyable."},
+      {"en": "Their friendship started at primary school.", "note": "friend (ami) + -ship (relation) → l'amitié. Pense à relationship."}
+    ]
+  },
+  "activities": [
+    {
+      "title": "Découpe les mots",
+      "type": "cut",
+      "prompt": "Clique entre les lettres pour séparer le radical, le préfixe et le suffixe. Puis choisis le sens probable.",
+      "words": [
+        {"word": "careless", "cuts": [4], "parts": [["care", "le soin, l'attention"], ["less", "sans"]], "options": ["négligent, sans attention", "très prudent", "inquiet"], "answer": 0, "context": "Care + less : sans attention → négligent. A careless driver = un conducteur imprudent."},
+        {"word": "unfriendly", "cuts": [2, 8], "parts": [["un", "contraire"], ["friend", "ami"], ["ly", "forme un adjectif"]], "options": ["peu aimable, froid", "sans amis", "très sympathique"], "answer": 0, "context": "Friendly = amical ; un- inverse le sens : peu aimable."},
+        {"word": "disagreement", "cuts": [3, 8], "parts": [["dis", "contraire"], ["agree", "être d'accord"], ["ment", "forme un nom"]], "options": ["un désaccord", "un accord", "une discussion calme"], "answer": 0, "context": "Dis + agree = ne pas être d'accord ; -ment en fait un nom : un désaccord."},
+        {"word": "rebuild", "cuts": [2], "parts": [["re", "à nouveau"], ["build", "construire"]], "options": ["reconstruire", "démolir", "construire rapidement"], "answer": 0, "context": "Re- = à nouveau : reconstruire. Comme replay, rewrite, recycle."}
+      ]
+    },
+    {
+      "title": "Que signifient les préfixes et suffixes ?",
+      "type": "match",
+      "prompt": "Associe chaque élément à son sens. Ces éléments reviennent dans des milliers de mots.",
+      "choices": ["contraire, pas", "sans", "plein de, qui a", "à nouveau", "forme un nom d'état ou de qualité", "mal, de travers", "qu'on peut", "trop, au-dessus"],
+      "items": [
+        {"text": "un- (unhappy, unknown)", "answer": 0, "why": "un- = le contraire : unhappy = malheureux."},
+        {"text": "-less (hopeless, useless)", "answer": 1, "why": "-less = sans : hopeless = sans espoir."},
+        {"text": "-ful (helpful, colourful)", "answer": 2, "why": "-ful = plein de : helpful = qui aide, serviable."},
+        {"text": "re- (replay, rethink)", "answer": 3, "why": "re- = à nouveau : rethink = repenser."},
+        {"text": "-ness (kindness, darkness)", "answer": 4, "why": "-ness forme un nom : kindness = la gentillesse."},
+        {"text": "mis- (misunderstand, mislead)", "answer": 5, "why": "mis- = mal : misunderstand = mal comprendre."},
+        {"text": "-able (readable, washable)", "answer": 6, "why": "-able = qu'on peut : washable = lavable."},
+        {"text": "over- (overpopulation, overeat)", "answer": 7, "why": "over- = trop : overpopulation = surpopulation."}
+      ]
+    },
+    {
+      "title": "Vérifie dans le contexte",
+      "type": "match",
+      "transfer": true,
+      "prompt": "Décompose le mot en gras dans ta tête, puis choisis le sens qui convient dans la phrase.",
+      "items": [
+        {"text": "The rescue team worked tirelessly for three days.", "choices": ["sans se fatiguer, sans relâche", "avec fatigue", "rapidement"], "answer": 0, "why": "tire (fatiguer) + -less (sans) + -ly (adverbe) : sans relâche."},
+        {"text": "Unemployment is a major issue in this region.", "choices": ["le chômage", "l'emploi", "l'entreprise"], "answer": 0, "why": "un- + employ (employer) + -ment : le fait de ne pas avoir d'emploi, le chômage."},
+        {"text": "These bottles are reusable.", "choices": ["réutilisables", "jetables", "recyclées"], "answer": 0, "why": "re- (à nouveau) + use + -able (qu'on peut) : qu'on peut utiliser à nouveau."},
+        {"text": "His childhood was spent in Glasgow.", "choices": ["son enfance", "ses enfants", "sa jeunesse d'adulte"], "answer": 0, "why": "child (enfant) + -hood (période, état) : l'enfance. Comme neighbourhood."},
+        {"text": "She felt powerless in front of the crowd.", "choices": ["impuissante", "très puissante", "en colère"], "answer": 0, "why": "power (pouvoir) + -less (sans) : sans pouvoir, impuissante."}
+      ]
+    }
+  ],
+  "takeaway": [
+    "Avant le dictionnaire, cherche le mot connu caché à l'intérieur.",
+    "Les préfixes changent souvent le sens (un-, dis-, mis-, re-, over-).",
+    "Les suffixes changent souvent la nature du mot (-ness, -ment, -ship, -hood → nom ; -ful, -less, -able → adjectif ; -ly → adverbe).",
+    "La décomposition donne une hypothèse : vérifie-la toujours dans la phrase."
+  ]
+}

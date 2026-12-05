@@ -1,0 +1,125 @@
+{
+  "id": "modaux",
+  "title": "Les modaux : capacité, obligation, conseil, probabilité",
+  "rubric": "toolbox",
+  "group": "Structures",
+  "level": "A2–B1",
+  "status": "a_valider",
+  "goal": "Nuancer ce que tu dis : ce qui est possible, obligatoire, interdit, conseillé ou probable.",
+  "learn": [
+    "Comprendre l'idée exprimée par chaque modal.",
+    "Construire une phrase avec un modal (sans to, sans -s).",
+    "Distinguer must, have to et mustn't / don't have to.",
+    "Exprimer une probabilité plus ou moins forte."
+  ],
+  "observe": {
+    "intro": "Un lycée installe des caméras dans la cour. Le règlement affiché à l'entrée dit :",
+    "text": [
+      "Students must wear their ID badge at all times.",
+      "You can use your phone in the cafeteria, but you mustn't film other students.",
+      "You should report any problem to a member of staff.",
+      "Cameras may record you in all outdoor areas."
+    ],
+    "question": "Pour chaque phrase, dis s'il s'agit d'une obligation, d'une permission, d'une interdiction, d'un conseil ou d'une possibilité. Que remarques-tu sur le verbe qui suit le modal ?",
+    "answer": "must = obligation ; can = permission ; mustn't = interdiction ; should = conseil ; may = possibilité. Après chaque modal, le verbe est à la base verbale : wear, use, film, report, record (pas de to, pas de -s)."
+  },
+  "when": {
+    "title": "Quel modal pour quelle idée ?",
+    "intro": "Un modal ne décrit pas un fait : il donne le point de vue de celui qui parle sur ce fait.",
+    "rows": [
+      {"situation": "Capacité, permission", "example": "She can speak three languages. / Can I open the window?", "why": "can = être capable de / avoir le droit de."},
+      {"situation": "Obligation", "example": "You must be on time. / I have to wear a uniform.", "why": "must : obligation ressentie par celui qui parle ; have to : règle extérieure."},
+      {"situation": "Interdiction", "example": "You mustn't cheat during the test.", "why": "mustn't = c'est interdit."},
+      {"situation": "Absence d'obligation", "example": "You don't have to come, it's optional.", "why": "don't have to = ce n'est pas nécessaire (mais pas interdit)."},
+      {"situation": "Conseil", "example": "You should sleep more.", "why": "should = il faudrait, tu devrais."},
+      {"situation": "Probabilité", "example": "It may rain. / He must be tired after the match.", "why": "may / might / could = peut-être ; must = déduction quasi certaine."}
+    ]
+  },
+  "build": {
+    "title": "Comment les construire ?",
+    "rule": "Sujet + MODAL + base verbale. Pas de to, pas de -s, pas de do pour la question ou la négation.",
+    "rows": [
+      {"form": "Affirmative", "pattern": "Sujet + modal + base verbale", "example": "He can swim."},
+      {"form": "Négative", "pattern": "Sujet + modal + not + base verbale", "example": "You shouldn't worry. / She can't come."},
+      {"form": "Interrogative", "pattern": "Modal + sujet + base verbale ?", "example": "Should I call her?"},
+      {"form": "Have to (pas un vrai modal)", "pattern": "have / has to + base verbale ; don't / doesn't have to", "example": "She has to leave at 6. / We don't have to pay."}
+    ],
+    "notes": [
+      "Contractions : can't (cannot), mustn't, shouldn't, won't (will not), couldn't.",
+      "Au passé : can → could (capacité), must / have to → had to (obligation).",
+      "Ought to existe aussi pour le conseil (You ought to rest), mais il est plus formel que should."
+    ]
+  },
+  "compare": {
+    "title": "Le piège mustn't / don't have to",
+    "intro": "En français, « tu ne dois pas » peut cacher deux idées très différentes.",
+    "cols": [
+      {"label": "mustn't", "idea": "C'est interdit", "markers": ["You mustn't use your phone during the exam.", "= tu n'as pas le droit"]},
+      {"label": "don't have to", "idea": "Ce n'est pas obligatoire", "markers": ["You don't have to wear a uniform on Fridays.", "= tu n'es pas obligé"]}
+    ],
+    "trap": "Après un modal, jamais de to : She can to dance ✗ → She can dance. Et jamais de -s : He musts ✗ → He must.",
+    "variant": "Les Américains utilisent davantage have to et have got to (gotta à l'oral) que must pour l'obligation."
+  },
+  "mistakes": [
+    {"wrong": "She can sings very well.", "right": "She can sing very well.", "rule": "Après un modal, base verbale sans -s."},
+    {"wrong": "You must to wear a helmet.", "right": "You must wear a helmet.", "rule": "Pas de to après must (mais have to, avec to)."},
+    {"wrong": "Do you can help me?", "right": "Can you help me?", "rule": "Question : on inverse le modal et le sujet, sans do."},
+    {"wrong": "You mustn't come, it's optional.", "right": "You don't have to come, it's optional.", "rule": "Optionnel = absence d'obligation : don't have to."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Quelle idée exprime le modal ?", "type": "mcq",
+      "items": [
+        {"q": "You ___ smoke inside the school. It's forbidden.", "options": ["mustn't", "don't have to"], "answer": 0, "hints": ["Lis la deuxième phrase : forbidden."], "why": "Forbidden = interdit : mustn't."},
+        {"q": "It's Saturday tomorrow: I ___ get up early.", "options": ["mustn't", "don't have to"], "answer": 1, "hints": ["Est-ce interdit de se lever tôt le samedi ?"], "why": "Ce n'est pas interdit, juste pas nécessaire : don't have to."},
+        {"q": "You look exhausted. You ___ go to bed earlier.", "options": ["should", "can"], "answer": 0, "hints": ["Est-ce une permission ou un conseil ?"], "why": "On donne un conseil : should."},
+        {"q": "Take an umbrella: it ___ rain this afternoon.", "options": ["might", "must"], "answer": 0, "hints": ["Est-on sûr qu'il va pleuvoir ?"], "why": "Simple possibilité : might (ou may)."},
+        {"q": "When I was five, I ___ already read.", "options": ["can", "could"], "answer": 1, "hints": ["When I was five : présent ou passé ?"], "why": "Capacité dans le passé : could."}
+      ]
+    },
+    {
+      "step": "Apply", "title": "Complète avec le bon modal", "type": "gap",
+      "intro": "Le sens à exprimer est indiqué entre parenthèses.",
+      "items": [
+        {"before": "Students", "verb": "obligation", "after": "show their badge at the entrance.", "answers": ["must", "have to"], "hints": ["Une règle du lycée."], "why": "Obligation : must (ou have to pour une règle extérieure)."},
+        {"before": "", "verb": "permission : I / borrow", "after": "your charger, please?", "answers": ["Can I borrow", "Could I borrow", "May I borrow"], "hints": ["Question : modal + sujet + base verbale."], "why": "Demande de permission : Can / Could / May I borrow…? (could et may sont plus polis)."},
+        {"before": "You", "verb": "conseil, négatif", "after": "post your address online.", "answers": ["shouldn't", "should not"], "hints": ["Un conseil à la forme négative."], "why": "Conseil négatif : shouldn't."},
+        {"before": "He's been training for months. He", "verb": "déduction quasi certaine", "after": "be ready for the race.", "answers": ["must"], "hints": ["On est presque sûr, on déduit."], "why": "Déduction logique, quasi certaine : must."},
+        {"before": "Last year, we", "verb": "obligation passée", "after": "wear a uniform.", "answers": ["had to"], "hints": ["Must n'a pas de passé…"], "why": "Obligation au passé : had to."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["My brother", "cans", "play the piano."], "error": 1, "fix": "My brother can play the piano.", "hints": ["Un modal change-t-il à la 3e personne ?"], "why": "Les modaux ne prennent jamais de -s."},
+        {"tokens": ["You", "should to", "revise", "every day."], "error": 1, "fix": "You should revise every day.", "hints": ["Après should…"], "why": "Pas de to après should."},
+        {"tokens": ["Do", "we", "must", "wear a mask?"], "error": 0, "fix": "Must we wear a mask? / Do we have to wear a mask?", "hints": ["Un modal a-t-il besoin de do pour la question ?"], "why": "Pas de do avec un modal. Must we…? (formel) ou Do we have to…? (plus courant)."},
+        {"tokens": ["She", "can", "speaks", "Japanese."], "error": 2, "fix": "She can speak Japanese.", "hints": ["Regarde le verbe après le modal."], "why": "Base verbale après can : speak."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi d'écrire", "type": "write",
+      "task": "Ton lycée veut installer des caméras dans les couloirs. Rédige en 50 à 70 mots une proposition de règlement « juste » pour tout le monde : ce qui est obligatoire, interdit, permis, conseillé.",
+      "min": 50, "max": 70,
+      "criteria": [
+        "J'ai utilisé au moins quatre modaux différents.",
+        "J'ai utilisé mustn't ou don't have to correctement.",
+        "Aucun to ni -s après un modal.",
+        "J'ai justifié au moins une règle avec because."
+      ],
+      "toolbox": ["Cameras can…", "Staff must…", "Students don't have to…", "Nobody should…", "Images mustn't…", "because…"],
+      "model": "Cameras can film the corridors, but they mustn't record inside the classrooms or the toilets because everyone needs privacy. Only the head teacher should watch the videos, and images must be deleted after a week. Students don't have to sign anything, but they should be informed. Finally, parents may ask to see the rules at any time."
+    }
+  ],
+  "checklist": [
+    "Je sais quelle idée exprime chaque modal.",
+    "Je ne mets ni to ni -s après un modal.",
+    "Je distingue mustn't et don't have to.",
+    "Je sais exprimer une probabilité plus ou moins forte."
+  ],
+  "related": [
+    {"id": "opinion", "title": "Donner et justifier son opinion"},
+    {"id": "questions", "title": "Poser une question et faire une négation"}
+  ]
+}

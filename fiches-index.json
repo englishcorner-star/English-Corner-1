@@ -1,0 +1,158 @@
+{
+ "fiches": [
+  {
+   "id": "present-simple-be-ing",
+   "title": "Present simple ou BE + ING ?",
+   "group": "Temps et aspects",
+   "level": "A1–A2",
+   "ready": true,
+   "keywords": [
+    "présent",
+    "present continuous",
+    "habitudes",
+    "action en cours"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "preterit",
+   "title": "Le prétérit : raconter au passé",
+   "group": "Temps et aspects",
+   "level": "A2",
+   "ready": true,
+   "keywords": [
+    "past simple",
+    "passé",
+    "verbes irréguliers",
+    "-ed"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "present-perfect",
+   "title": "Present perfect ou prétérit ?",
+   "group": "Temps et aspects",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "present perfect",
+    "prétérit",
+    "past simple",
+    "since",
+    "for",
+    "ever",
+    "never",
+    "already",
+    "yet",
+    "passé composé"
+   ]
+  },
+  {
+   "id": "voix-passive",
+   "title": "La voix passive",
+   "group": "Structures",
+   "level": "B1",
+   "ready": true,
+   "keywords": [
+    "passive",
+    "be + participe passé",
+    "by"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "comparatifs",
+   "title": "Comparer : comparatifs et superlatifs",
+   "group": "Structures",
+   "level": "A2",
+   "ready": true,
+   "keywords": [
+    "comparatif",
+    "superlatif",
+    "than",
+    "the most",
+    "as as"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "modaux",
+   "title": "Les modaux : capacité, obligation, conseil, probabilité",
+   "group": "Structures",
+   "level": "A2–B1",
+   "ready": true,
+   "keywords": [
+    "can",
+    "must",
+    "should",
+    "may",
+    "might",
+    "have to"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "questions",
+   "title": "Poser une question et faire une négation",
+   "group": "Syntaxe",
+   "level": "A1–A2",
+   "ready": true,
+   "keywords": [
+    "question",
+    "négation",
+    "auxiliaire",
+    "do",
+    "does",
+    "did"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "opposition-concession",
+   "title": "Nuancer : however, whereas, although, despite",
+   "group": "Connecteurs",
+   "level": "B1–B2",
+   "ready": true,
+   "keywords": [
+    "connecteurs",
+    "opposition",
+    "concession",
+    "nuancer"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "opinion",
+   "title": "Donner et justifier son opinion",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "keywords": [
+    "opinion",
+    "agree",
+    "disagree",
+    "I think",
+    "in my opinion"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "quantifieurs",
+   "title": "Some, any, much, many : les quantifieurs",
+   "group": "Syntaxe",
+   "level": "A2",
+   "ready": true,
+   "keywords": [
+    "some",
+    "any",
+    "much",
+    "many",
+    "a lot of",
+    "few",
+    "little"
+   ],
+   "status": "a_valider"
+  }
+ ]
+}

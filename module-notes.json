@@ -1,0 +1,82 @@
+{
+  "id": "notes",
+  "title": "Take effective notes",
+  "fr": "Prendre des notes rapides pendant une écoute : mots-clés, nombres, noms et symboles.",
+  "level": "A2–B2",
+  "skill": "CO",
+  "duration": "25 minutes",
+  "status": "a_valider",
+  "why": "Pendant une compréhension orale, tu n'as pas le temps d'écrire des phrases : si tu écris tout, tu rates la suite. Les bonnes notes sont courtes, organisées et pleines d'indices : des mots-clés, des chiffres, des noms propres, des flèches. Tu les complètes à chaque écoute, puis tu t'en sers pour reconstruire le sens.",
+  "how": [
+    "Avant d'écouter : lis le titre et prépare ta feuille (par exemple une colonne par personne qui parle).",
+    "1re écoute : note le sujet, qui parle, où, quand.",
+    "2e écoute : ajoute les détails — nombres, noms, actions, causes, conséquences.",
+    "3e écoute : vérifie, complète, corrige.",
+    "Écris en français, en anglais ou les deux : l'important est de te relire."
+  ],
+  "example": {
+    "intro": "Voici comment une élève a noté une phrase entendue à la radio :",
+    "lines": [
+      {"en": "The number of people who cycle to work in London has increased by forty per cent since 2020, mainly because of new cycle lanes.", "note": "Ses notes : « London – vélo travail ↑ 40 % depuis 2020 ← pistes cyclables ». Six mots-clés, un symbole pour l'augmentation et une flèche pour la cause."},
+      {"en": "However, many drivers say traffic jams have got worse.", "note": "Ses notes : « ≠ automobilistes : bouchons ↑ ». Le symbole ≠ remplace however."}
+    ]
+  },
+  "activities": [
+    {
+      "title": "Les symboles de la prise de notes",
+      "type": "match",
+      "prompt": "Associe chaque symbole ou abréviation à son sens.",
+      "choices": ["augmentation", "diminution", "conséquence, donc", "opposition, mais", "ajout, et aussi", "information incertaine", "environ", "avec / sans"],
+      "items": [
+        {"text": "↑", "answer": 0, "why": "↑ = augmente, hausse."},
+        {"text": "↓", "answer": 1, "why": "↓ = baisse, diminue."},
+        {"text": "→", "answer": 2, "why": "→ = entraîne, donc, conséquence."},
+        {"text": "≠", "answer": 3, "why": "≠ = contraire, opposition (but, however)."},
+        {"text": "+", "answer": 4, "why": "+ = et, en plus (moreover, also)."},
+        {"text": "?", "answer": 5, "why": "? = je ne suis pas sûr(e), à vérifier à la prochaine écoute."},
+        {"text": "≈ ou ~", "answer": 6, "why": "≈ = environ (about, around)."},
+        {"text": "w/ – w/o", "answer": 7, "why": "w/ = with, w/o = without."}
+      ]
+    },
+    {
+      "title": "Écoute et prends des notes : un reportage radio",
+      "type": "listen",
+      "prompt": "Écoute ce court reportage (voix de synthèse) jusqu'à trois fois. Prends des notes, puis compare-les avec les informations clés.",
+      "text": "Good morning, this is Radio Yorkshire. In Leeds, a group of teenagers has turned an empty car park into a community garden. The project started last spring with only six volunteers. Today, more than sixty people take part, from children to retired neighbours. They grow vegetables, fruit and herbs, and they give half of their harvest to a local food bank. According to the organisers, the garden has also brought the community closer together. However, they still need money to build a greenhouse before the winter.",
+      "symbols": ["↑", "↓", "→", "≠", "+", "?", "≈"],
+      "keywords": [
+        {"label": "Lieu : Leeds", "any": ["leeds"]},
+        {"label": "Qui : des adolescents", "any": ["teen", "ados", "adolescent", "jeunes", "young"]},
+        {"label": "Quoi : un jardin partagé à la place d'un parking", "any": ["garden", "jardin", "car park", "parking"]},
+        {"label": "Chiffres : 6 bénévoles au début → plus de 60 aujourd'hui", "any": ["60", "sixty", "soixante"]},
+        {"label": "Ce qu'ils cultivent : légumes, fruits, herbes", "any": ["vegetable", "légume", "fruit", "herb"]},
+        {"label": "La moitié de la récolte pour une banque alimentaire", "any": ["food bank", "banque", "half", "moitié", "50"]},
+        {"label": "Problème : besoin d'argent pour une serre avant l'hiver", "any": ["money", "argent", "greenhouse", "serre", "winter", "hiver"]}
+      ],
+      "model": "Radio Yorkshire – LEEDS\nados → parking vide = jardin partagé\ndébut : printemps dernier, 6 bénévoles → auj. 60+ (enfants + retraités)\ncultivent : légumes + fruits + herbes\n½ récolte → banque alimentaire\n+ rapproche les habitants\n≠ besoin €€ → serre avant hiver"
+    },
+    {
+      "title": "Transfert : une interview",
+      "type": "listen",
+      "transfer": true,
+      "prompt": "Nouvelle écoute, même méthode. Cette fois, deux informations s'opposent : repère-les avec le symbole ≠.",
+      "text": "Today we are talking to Amira, a seventeen-year-old student from Glasgow who spent three months in Canada last year. Amira, what surprised you the most? Well, the temperatures! In January it was minus twenty-five degrees. But people were so friendly that I never felt cold inside. I lived with a host family near Toronto and I went to a local high school. The hardest part was the first two weeks, because everyone spoke very fast. In the end, my English improved a lot, and I would love to go back to study at university.",
+      "symbols": ["↑", "→", "≠", "+", "?"],
+      "keywords": [
+        {"label": "Amira, 17 ans, de Glasgow", "any": ["amira", "17", "seventeen", "glasgow"]},
+        {"label": "3 mois au Canada (près de Toronto)", "any": ["3 mois", "three months", "3 months", "canada", "toronto"]},
+        {"label": "Froid : −25 °C en janvier", "any": ["-25", "−25", "25", "minus", "froid", "cold"]},
+        {"label": "≠ gens très chaleureux", "any": ["friendly", "sympa", "chaleureux", "gentils"]},
+        {"label": "Difficulté : les 2 premières semaines, on parlait vite", "any": ["2 semaines", "two weeks", "2 weeks", "fast", "vite"]},
+        {"label": "Résultat : anglais ↑, veut revenir pour l'université", "any": ["improve", "progress", "progrès", "university", "université", "fac"]}
+      ],
+      "model": "Amira, 17, Glasgow\n3 mois Canada (famille d'accueil près Toronto + lycée)\nsurprise : froid −25° en janvier ≠ gens très chaleureux\ndifficile : 2 1res semaines → parlent vite\nfin : anglais ↑↑ → veut revenir à l'université"
+    }
+  ],
+  "takeaway": [
+    "Note des mots-clés, jamais des phrases entières.",
+    "Les nombres, les noms propres et les lieux sont faciles à repérer : note-les tout de suite.",
+    "Utilise des symboles (↑ ↓ → ≠ + ?) pour gagner du temps.",
+    "Complète tes notes à chaque écoute, puis relis-les pour reconstruire le sens."
+  ]
+}

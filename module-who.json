@@ -1,0 +1,60 @@
+{
+  "id": "who",
+  "title": "Who does what?",
+  "fr": "Associer chaque acteur à ses actions pour reconstruire une situation.",
+  "level": "A2–B1",
+  "skill": "CE / CO",
+  "duration": "20 minutes",
+  "status": "a_valider",
+  "why": "Dans un document historique, social ou argumentatif, plusieurs personnes ou groupes interviennent. Si tu mélanges qui fait quoi, tu fais un contresens. Repérer chaque acteur, puis relier chaque verbe à son sujet, te permet de reconstruire la situation pas à pas.",
+  "how": [
+    "Repère les acteurs : personnes, groupes, institutions (souvent des noms propres ou des noms de groupes).",
+    "Pour chaque verbe, demande-toi : qui fait l'action ?",
+    "Attention à la voix passive : le sujet subit l'action (was welcomed by…).",
+    "Pose-toi les questions : Who? Does what? To whom? Why? Who benefits? Who is affected?"
+  ],
+  "example": {
+    "intro": "Observe comment on relie acteurs et actions dans ce passage :",
+    "lines": [
+      {"en": "In 1948, the British government invited workers from the Caribbean to help rebuild the country.", "note": "Acteur : the British government → action : invited. Bénéficiaires : workers from the Caribbean. But : to help rebuild."},
+      {"en": "Many of them found jobs in hospitals and on buses, but some landlords refused to rent rooms to them.", "note": "Deux acteurs, deux actions opposées : them (les travailleurs) → found jobs ; some landlords → refused. But signale l'opposition."},
+      {"en": "In 2018, the newcomers' children were wrongly threatened with deportation.", "note": "Voix passive : les enfants subissent l'action (were threatened). L'acteur n'est pas nommé ici."}
+    ]
+  },
+  "activities": [
+    {
+      "title": "Qui fait quoi ?",
+      "type": "match",
+      "prompt": "Lis le texte, puis associe chaque action à l'acteur qui la réalise.",
+      "context": "In 1955, Grace left Jamaica with her two daughters to join her husband, Winston, in London. Winston had arrived three years earlier and worked as a bus driver. At first, the family lived in a single room, because many landlords refused to rent to Caribbean families. Grace trained as a nurse and was soon hired by a hospital in Brixton. Their daughters went to the local school, where a teacher encouraged them to continue their studies. Years later, the eldest daughter became a journalist and wrote about her parents' journey.",
+      "choices": ["Grace", "Winston", "many landlords", "a hospital", "a teacher", "the eldest daughter"],
+      "items": [
+        {"text": "… drove a bus in London.", "answer": 1, "why": "Winston … worked as a bus driver."},
+        {"text": "… refused to rent rooms to Caribbean families.", "answer": 2, "why": "many landlords refused to rent…"},
+        {"text": "… hired Grace.", "answer": 3, "why": "Voix passive : Grace was hired by a hospital → c'est l'hôpital qui l'embauche."},
+        {"text": "… encouraged the girls to study.", "answer": 4, "why": "a teacher encouraged them…"},
+        {"text": "… trained to become a nurse.", "answer": 0, "why": "Grace trained as a nurse."},
+        {"text": "… wrote about the family's story.", "answer": 5, "why": "the eldest daughter … wrote about her parents' journey."}
+      ]
+    },
+    {
+      "title": "Who benefits? Who is affected?",
+      "type": "match",
+      "transfer": true,
+      "prompt": "Nouveau document : lis-le, puis réponds à chaque question en choisissant le bon acteur.",
+      "context": "A city council in Manchester has decided to close a busy road near three schools during school hours. The council says the measure will reduce pollution. Parents' associations welcomed the decision, but local shop owners complained that they were losing customers. Cyclists, on the other hand, can now ride safely to the city centre.",
+      "items": [
+        {"text": "Who made the decision?", "choices": ["the city council", "the parents' associations", "the shop owners"], "answer": 0, "why": "A city council … has decided to close a road."},
+        {"text": "Who supports the decision?", "choices": ["the shop owners", "the parents' associations", "the city council only"], "answer": 1, "why": "Parents' associations welcomed the decision."},
+        {"text": "Who is negatively affected?", "choices": ["the cyclists", "the schools", "the local shop owners"], "answer": 2, "why": "shop owners complained that they were losing customers."},
+        {"text": "Who benefits, apart from the schools?", "choices": ["the cyclists", "the shop owners", "the drivers"], "answer": 0, "why": "Cyclists … can now ride safely. On the other hand annonce un contraste avec les commerçants."}
+      ]
+    }
+  ],
+  "takeaway": [
+    "Fais la liste des acteurs avant de chercher les détails.",
+    "Relie chaque verbe à son sujet : c'est lui qui fait l'action.",
+    "Avec la voix passive, l'acteur vient après by (ou n'est pas nommé).",
+    "Les questions Who benefits? Who is affected? Who is responsible? aident à comprendre les enjeux."
+  ]
+}

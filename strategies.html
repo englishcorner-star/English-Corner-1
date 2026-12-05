@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Strategies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<style>
+.head{background:var(--strat);color:var(--strat-ink)}
+.head p{font-size:19px;max-width:62ch;margin:.4em 0 0}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.steps3 div{background:color-mix(in srgb,var(--paper) 70%,transparent);border-radius:20px;padding:16px 18px}
+.steps3 b{font-family:Fraunces,serif;font-size:22px;display:block}
+@media(max-width:700px){.steps3{grid-template-columns:minmax(0,1fr)}}
+.feat{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(20px,3vw,32px);border-radius:28px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:transform .2s}
+.feat:hover{transform:translateY(-3px)}
+.feat .tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 16px}
+.feat .tags .chip{background:var(--strat);color:var(--strat-ink)}
+.mini{background:var(--bg);border-radius:20px;padding:18px 20px;font-size:17px;line-height:1.9}
+.mini .t{background:var(--sound);box-shadow:0 2px 0 var(--sound-ink);border-radius:5px;padding:0 2px}
+.mini .c{background:var(--strat);box-shadow:0 2px 0 var(--strat-ink);border-radius:5px;padding:0 2px}
+.mini .note{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:15px;color:var(--strat-ink);font-weight:700}
+@media(max-width:800px){.feat{grid-template-columns:minmax(0,1fr)}}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:18px}
+.mod{padding:20px;border-radius:var(--radius);border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);min-height:170px;transition:transform .2s}
+.mod:hover{transform:translateY(-3px)}
+.mod .chip{background:var(--strat);color:var(--strat-ink)}
+.mod h3{font-size:19px;margin:0}
+.mod .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+</style>
+<section class="band head" id="head"><div class="wrap">
+  <h1>Learning Strategies</h1>
+  <p>Learn how to learn. Comprendre un texte ou un document audio, ce n'est pas connaître tous les mots : c'est savoir où chercher les indices. Le Strategy Lab t'entraîne à utiliser ces stratégies, une par une, puis toutes ensemble.</p>
+  <div class="steps3">
+    <div><b>Identify</b>Je repère ce que je comprends : mots connus, mots transparents, nombres, noms, connecteurs.</div>
+    <div><b>Connect</b>Je relie les indices entre eux : qui fait quoi, pourquoi, avec quelles conséquences.</div>
+    <div><b>Deduce</b>J'en tire le sens, le point de vue, l'implicite… et je sais dire <i lang="en">How do I know?</i></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Strategy Lab</h2>
+  <div id="featured"></div>
+  <h2 style="margin-top:40px">Les modules par stratégie</h2>
+  <p class="muted">Chaque module travaille une stratégie : une explication, un exemple commenté, des activités corrigées, puis un transfert sur un nouveau document.</p>
+  <div class="mods" id="mods"></div>
+</div></section>
+</main>
+<script src="site.js"></script>
+<script>
+{
+  const {esc, frame, data, deco, icon} = EC;
+  frame('strategies.html');
+  deco(document.getElementById('head'), ['strat', 'bulb', 'vocab', 'check', 'pen', 'strat']);
+  data('labs-index.json').then(({labs}) => {
+    const f = labs.find(l => l.page === 'lab');
+    document.getElementById('featured').innerHTML = `<a class="feat" href="lab.html#${esc(f.id)}">
+      <div><span class="chip">Parcours complet · ${esc(f.level)}</span><h3 style="font-size:clamp(24px,3vw,32px);margin-top:12px" lang="en">${esc(f.title)}</h3>
+      <p>${esc(f.what)}</p><div class="tags">${f.strategies.map(s => `<span class="chip" lang="en">${esc(s)}</span>`).join('')}</div>
+      <span class="btn primary">Commencer le parcours →</span></div>
+      <div class="mini" aria-hidden="true" lang="en">For one week, its 900 <span class="t">students</span> had to leave their phones in a locker. <span class="c">However</span>, after two or three days, the <span class="t">atmosphere</span> began to <span class="t">change</span>.
+        <div class="note">${icon('strat')} Mots transparents et connecteurs repérés</div></div></a>`;
+    document.getElementById('mods').innerHTML = labs.filter(l => l.page === 'module').map(l => `<a class="mod" href="module.html#${esc(l.id)}"><h3 lang="en">${esc(l.title)}</h3><p class="small" style="margin:0">${esc(l.what)}</p>
+      <span class="meta"><span class="chip">${esc(l.level)}</span><span class="chip">${esc(l.skill)}</span></span></a>`).join('');
+  });
+}
+</script>
+</body>
+</html>
